@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="ur" dir="rtl" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -298,15 +298,30 @@
   .sidebar-products{display:none;}
   .sidebar-footer{margin-top:auto; padding:25px 8px 0; border-top:1px solid rgba(246,243,231,.12); text-align:center; color:rgba(246,243,231,.7); font-size:12px; line-height:1.9; letter-spacing:.04em;}
   .sidebar-footer strong{color:#f6f3e7; font-weight:500;}
+  .language-control{display:flex; align-items:center; justify-content:space-between; gap:10px; margin:0 8px 18px; color:rgba(246,243,231,.78); font-size:13px;}
+  .language-control label{white-space:nowrap;}
+  .language-control select{min-width:118px; padding:8px 10px; border:1px solid rgba(246,243,231,.2); border-radius:10px; background:#10251a; color:#f6f3e7; font:inherit;}
   .sidebar-toggle{display:none; position:fixed; left:16px; top:92px; z-index:65; width:44px; height:44px; border:1px solid rgba(246,243,231,.25); border-radius:50%; background:var(--deepgreen); color:#fff; box-shadow:0 8px 22px rgba(0,0,0,.22);}
   .sidebar-toggle svg{width:20px; height:20px;}
   .sidebar-close{display:none;}
   .sidebar-scrim{display:none; position:fixed; inset:0; z-index:69; border:0; background:rgba(4,15,9,.64); opacity:0; transition:opacity .25s ease;}
   .page-content{margin-left:290px;}
+  html[lang="ur"] body{font-family:'Jameel Noori Nastaleeq','Noto Nastaliq Urdu',sans-serif; line-height:2;}
+  html[lang="ur"] h1,html[lang="ur"] h2,html[lang="ur"] h3,html[lang="ur"] h4{font-family:'Jameel Noori Nastaleeq','Noto Nastaliq Urdu',sans-serif; letter-spacing:0;}
+  html[lang="ur"] .section-sidebar{left:auto; right:0; border-right:0; border-left:1px solid rgba(246,243,231,.14);}
+  html[lang="ur"] .page-content{margin-left:0; margin-right:290px;}
+  html[lang="ur"] .sidebar-toggle{left:auto; right:16px;}
+  html[lang="ur"] .sidebar-links a:hover,html[lang="ur"] .sidebar-links a.active,
+  html[lang="ur"] .sidebar-links .sidebar-products-link:hover{transform:translateX(-2px);}
+  html[lang="ur"] .sidebar-products-subnav{padding:2px 18px 1px 0;}
+  html[lang="ur"] .sidebar-links .sidebar-products-link{text-align:right;}
+  html[lang="ur"] .hero .urdu,html[lang="ur"] .urdu-name{font-family:'Jameel Noori Nastaleeq','Noto Nastaliq Urdu',sans-serif;}
+  html[lang="en"] .urdu-name{display:none;}
   header .brand, header nav.links, header .nav-cta{display:none;}
   header .nav{justify-content:flex-end;}
   .sidebar-toggle,.sidebar-close{display:none;}
   @media(max-width:920px){.section-sidebar{width:min(290px,86vw); transform:translateX(-105%); transition:transform .3s ease;}.section-sidebar.open{transform:translateX(0);}.section-sidebar.open~.sidebar-scrim{display:block; opacity:1;}.sidebar-toggle{display:flex; align-items:center; justify-content:center;}.sidebar-close{display:block; position:absolute; top:18px; right:14px; background:none; border:0; color:#fff; font-size:25px;}.page-content{margin-left:0;}}
+  @media(max-width:920px){html[lang="ur"] .section-sidebar{transform:translateX(105%);}html[lang="ur"] .section-sidebar.open{transform:translateX(0);}html[lang="ur"] .page-content{margin-right:0;}html[lang="ur"] .sidebar-toggle{right:14px; left:auto;}}
   @media(max-width:560px){
     .sidebar-toggle{top:14px; left:14px;}
     .nav{gap:10px;}
@@ -744,11 +759,10 @@
   .gallery-pagination{bottom:0!important;}
   .gallery-pagination .swiper-pagination-bullet{background:var(--hay); opacity:.4; transition:transform .25s ease, opacity .25s ease;}
   .gallery-pagination .swiper-pagination-bullet-active{opacity:1; transform:scale(1.25);}
-  #gallery{position:relative; overflow:hidden; background:url('factory-visit-crop-field-enhanced.jpg') center/cover fixed;}
+  #gallery{position:relative; overflow:hidden; background:var(--charcoal);}
   #gallery .wrap{position:relative; z-index:1;}
   .gallery-video{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:.08; filter:saturate(.7) contrast(1.1); pointer-events:none;}
-  #gallery::after{content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(10,25,16,.42),rgba(10,25,16,.28)); pointer-events:none;}
-  html[data-theme="dark"] #gallery::after{background:linear-gradient(90deg,rgba(10,25,16,.48),rgba(10,25,16,.34));}
+  #gallery::after{content:none;}
 
   /* ---------- PRODUCTS ---------- */
   .tabs{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:36px;}
@@ -888,7 +902,7 @@
   @media(max-width:760px){.faq-groups{grid-template-columns:1fr; gap:24px;}.faq-cta{align-items:flex-start; flex-direction:column;}}
 
   /* ---------- CONTACT ---------- */
-  .contact{background:linear-gradient(rgba(8,24,16,.56),rgba(8,24,16,.62)),url('contact-fields-sunset-enhanced.jpg') center/cover fixed; border-top:1px solid var(--line);}
+  .contact{background:var(--charcoal-3); border-top:1px solid var(--line);}
   .network-subhead{
     font-family:'Fraunces',serif; font-size:19px; font-weight:700; color:var(--cream);
     margin:36px 0 18px; display:flex; align-items:center; gap:8px;
@@ -1019,8 +1033,6 @@
   /* ---------- responsive ---------- */
   @media(max-width:920px){
     nav.links{display:none;}
-    #gallery{background-attachment:scroll;}
-    .contact{background-attachment:scroll;}
     .hero{min-height:auto;}
     .hero-grid{grid-template-columns:1fr; padding-top:12px;}
     .purpose-visuals{grid-column:auto; margin-top:0;}
@@ -1090,7 +1102,8 @@
     .grain-particles span{animation:none; display:none;}
   }
 
-  html body,html body *{font-family:'Inter',sans-serif!important; letter-spacing:0;}
+  html[lang="en"] body,html[lang="en"] body *{font-family:'Inter',sans-serif!important; letter-spacing:0;}
+  html[lang="ur"] body,html[lang="ur"] body *{font-family:'Jameel Noori Nastaleeq','Noto Nastaliq Urdu',sans-serif!important; letter-spacing:0;}
   html body .urdu,html body .urdu *{font-family:'Jameel Noori Nastaleeq','Noto Nastaliq Urdu',sans-serif!important;}
   html body{font-weight:400;}
   html body h1,html body h2,html body h3,html body h4{font-weight:700;}
@@ -1194,6 +1207,13 @@
 
 <aside class="section-sidebar" id="sectionSidebar" aria-label="Website sections">
   <button class="sidebar-close" onclick="toggleSidebar()" aria-label="Close sections">×</button>
+  <div class="language-control">
+    <label for="languageSelector">Language</label>
+    <select id="languageSelector" aria-label="Choose language">
+      <option value="ur">اردو</option>
+      <option value="en">English</option>
+    </select>
+  </div>
   <a class="sidebar-brand" href="index.html?page=home" aria-label="JS Feeds and Fodders home">
     <div class="brand-mark"><img id="sidebarLogoImg" alt="JS Feeds & Fodders logo"></div>
     <div><div class="t1">JS Feeds &amp; Fodders</div><div class="t2">Hasilpur</div></div>
@@ -2718,5 +2738,603 @@ observeReveals();
 })();
 </script>
 
+<script>
+(() => {
+  const translations = {
+    "Website sections":"ویب سائٹ کے حصے",
+    "Language":"زبان",
+    "Choose language":"زبان منتخب کریں",
+    "Close sections":"حصے بند کریں",
+    "JS Feeds and Fodders home":"جے ایس فیڈز اینڈ فوڈرز کا مرکزی صفحہ",
+    "Home":"صفحۂ اول",
+    "About Us":"ہمارے بارے میں",
+    "Farm Consultancy":"فارم کنسلٹنسی",
+    "Products":"مصنوعات",
+    "Expand product categories":"مصنوعات کی اقسام کھولیں",
+    "Collapse product categories":"مصنوعات کی اقسام بند کریں",
+    "Feeds":"ونڈہ",
+    "Fodders":"چارہ",
+    "Minerals":"منرلز",
+    "Factory Visit":"فیکٹری کا دورہ",
+    "Location":"مقام",
+    "Contact":"رابطہ",
+    "Why Choose Us":"ہمیں کیوں منتخب کریں",
+    "Customer Reviews":"گاہکوں کی آراء",
+    "Frequently Asked Questions":"اکثر پوچھے جانے والے سوالات",
+    "Dr Abdul Basit · Veterinary Doctor":"ڈاکٹر عبدالباسط · ویٹرنری ڈاکٹر",
+    "Open daily 09:00 – 18:00":"روزانہ کھلا ہے، صبح 09:00 تا شام 18:00",
+    "Open website sections":"ویب سائٹ کے حصے کھولیں",
+    "Close website sections":"ویب سائٹ کے حصے بند کریں",
+    "Hasilpur · Gojra · 5 Warehouse Points":"حاصل پور · گوجرہ · 5 گودام",
+    "Website identity":"ویب سائٹ کی شناخت",
+    "Distribution and export coverage":"فراہمی اور برآمد کے علاقے",
+    "JS Feeds and Fodders qualities":"جے ایس فیڈز اینڈ فوڈرز کی خصوصیات",
+    "Footer quick links":"فٹر کے فوری روابط",
+    "Toggle light/dark theme":"لائٹ یا ڈارک تھیم تبدیل کریں",
+    "Open cart":"کارٹ کھولیں",
+    "Shop Products":"مصنوعات خریدیں",
+    "Veterinary-led livestock nutrition":"ویٹرنری رہنمائی میں مویشیوں کی غذائیت",
+    "Open Now · 09:00 – 18:00 Daily":"ابھی کھلا ہے · روزانہ 09:00 تا 18:00",
+    "Opens 09:00 · Daily 09:00 – 18:00":"روزانہ 09:00 بجے کھلتا ہے · اوقات 09:00 تا 18:00",
+    "Feed that raises":"ایسی خوراک جو پروان چڑھائے",
+    "stronger dairy & goats": "صحت مند دودھ دینے والے جانور اور بکریاں",
+    "straight from the farm.":"براہِ راست فارم سے۔",
+    "JS Feeds & Fodders supplies A+ quality silage, hay, wanda and mineral mixtures to dairy and goat farmers across Hasilpur — order directly, or ask us for a price on WhatsApp.":"جے ایس فیڈز اینڈ فوڈرز حاصل پور اور دیگر علاقوں کے ڈیری اور بکری پالنے والے کسانوں کو اعلیٰ معیار کا سائیلیج، خشک چارہ، ونڈہ اور منرل مکسچر فراہم کرتا ہے۔ براہِ راست آرڈر دیں یا واٹس ایپ پر قیمت معلوم کریں۔",
+    "Meet Dr Abdul Basit":"ڈاکٹر عبدالباسط سے ملیے",
+    "Managing Director and practicing veterinary doctor. His hands-on farm consultancy shapes every JS formula for healthier animals, better milk yield, confident growth and stronger herds.":"منیجنگ ڈائریکٹر اور پریکٹس کرنے والے ویٹرنری ڈاکٹر۔ فارم پر ان کی عملی رہنمائی ہر جے ایس فارمولے کو صحت مند جانوروں، بہتر دودھ، متوازن نشوونما اور مضبوط ریوڑ کے لیے تیار کرنے میں مدد دیتی ہے۔",
+    "Hasilpur · Gojra · Rawalpindi":"حاصل پور · گوجرہ · راولپنڈی",
+    "Pakistan-wide supply":"پورے پاکستان میں فراہمی",
+    "UAE export ready":"متحدہ عرب امارات برآمد کے لیے دستیاب",
+    "View Products":"مصنوعات دیکھیں",
+    "Order on WhatsApp":"واٹس ایپ پر آرڈر کریں",
+    "Feed & Fodder Products":"ونڈہ اور چارے کی مصنوعات",
+    "Days Open Weekly":"ہفتے کے ساتوں دن کھلا",
+    "Export Quality Grade":"برآمدی معیار",
+    "Veterinary-led":"ویٹرنری رہنمائی میں",
+    "Formulated with livestock expertise":"مویشیوں کی مہارت کے مطابق تیار کردہ",
+    "Export-grade":"برآمدی معیار",
+    "Made for reliable quality":"قابلِ اعتماد معیار کے لیے تیار کردہ",
+    "Farm-tested":"فارم پر آزمودہ",
+    "Built around real herd needs":"ریوڑ کی حقیقی ضروریات کے مطابق",
+    "Fair & direct":"مناسب قیمت اور براہِ راست",
+    "Transparent farmer support":"کسانوں کے لیے واضح اور براہِ راست معاونت",
+    "JS Feeds factory and livestock nutrition":"جے ایس فیڈز کی فیکٹری اور مویشیوں کی غذائیت",
+    "From healthy crops to healthy herds":"صحت مند فصلوں سے صحت مند ریوڑ تک",
+    "Farm-grown nutrition for cattle and goats":"گائے اور بکریوں کے لیے فارم پر اگائی گئی غذائیت",
+    "Healthy Cattle, Fresh Fodder":"صحت مند مویشی، تازہ چارہ",
+    "A farm-side view of livestock nutrition":"فارم پر مویشیوں کی غذائیت کا منظر",
+    "Cattle and goat nutrition":"گائے اور بکریوں کی غذائیت",
+    "Dairy cattle nutrition":"دودھ دینے والے مویشیوں کی غذائیت",
+    "Goat farm nutrition":"بکریوں کی غذائیت",
+    "premium feed":"اعلیٰ معیار کا چارہ",
+    "About Us":"ہمارے بارے میں",
+    "Farm-ready nutrition, guided by veterinary expertise.":"فارم کے لیے موزوں غذائیت، ویٹرنری مہارت کی رہنمائی میں۔",
+    "JS Feeds & Fodders is a Hasilpur-based supplier serving cattle and goat farmers across Punjab. It grew from farm-level consultancy into a dedicated silage, hay, wanda and mineral-mixture business. Veterinary and livestock-management experience informs the range, with a focus on everyday herd health, milk yield, weight gain and breeding — at fair, consistent rates.":"جے ایس فیڈز اینڈ فوڈرز حاصل پور میں قائم ادارہ ہے جو پنجاب بھر کے گائے اور بکری پالنے والے کسانوں کو خدمات فراہم کرتا ہے۔ فارم کنسلٹنسی سے شروع ہونے والا یہ کاروبار سائیلیج، خشک چارہ، ونڈہ اور منرل مکسچر فراہم کرتا ہے۔ ویٹرنری اور لائیوسٹاک مینجمنٹ کے تجربے کی بنیاد پر مصنوعات ریوڑ کی صحت، دودھ کی پیداوار، وزن میں اضافے اور افزائشِ نسل کے لیے مناسب اور منصفانہ قیمتوں پر تیار کی جاتی ہیں۔",
+    "JS Feeds and Fodders at a glance":"جے ایس فیڈز اینڈ فوڈرز ایک نظر میں",
+    "Feed & fodder range":"ونڈہ اور چارے کی اقسام",
+    "Silage, hay, wanda and mineral mixtures for cattle and goats.":"گائے اور بکریوں کے لیے سائیلیج، خشک چارہ، ونڈہ اور منرل مکسچر۔",
+    "Factory & supply network":"فیکٹری اور ترسیلی نیٹ ورک",
+    "Factories in Hasilpur and Gojra, warehouse partners across Pakistan, and UAE export availability.":"حاصل پور اور گوجرہ میں فیکٹریاں، پاکستان بھر میں گودام شراکت دار اور متحدہ عرب امارات برآمد کی سہولت۔",
+    "Quality & farmer support":"معیار اور کسانوں کی معاونت",
+    "A+ quality products, fair rates and direct help with product and order questions.":"اعلیٰ معیار کی مصنوعات، مناسب قیمتیں اور مصنوعات و آرڈرز سے متعلق براہِ راست رہنمائی۔",
+    "Meet the veterinary expert leading JS Feeds & Fodders":"جے ایس فیڈز اینڈ فوڈرز کی قیادت کرنے والے ویٹرنری ماہر سے ملیے",
+    "Managing Director · Veterinary Doctor · Farm Consultant":"منیجنگ ڈائریکٹر · ویٹرنری ڈاکٹر · فارم کنسلٹنٹ",
+    "Dr Abdul Basit's education, experience and expertise":"ڈاکٹر عبدالباسط کی تعلیم، تجربہ اور مہارت",
+    "Education":"تعلیم",
+    "Ph.D Student · M.Sc. Livestock Management":"پی ایچ ڈی کے طالب علم · ایم ایس سی لائیوسٹاک مینجمنٹ",
+    "Experience":"تجربہ",
+    "Veterinary Doctor & Farm Consultant":"ویٹرنری ڈاکٹر اور فارم کنسلٹنٹ",
+    "Expertise":"مہارت",
+    "Dairy cattle & goat nutrition":"ڈیری مویشیوں اور بکریوں کی غذائیت",
+    "Led by Dr Abdul Basit":"ڈاکٹر عبدالباسط کی قیادت میں",
+    "From veterinary knowledge to practical farm solutions.":"ویٹرنری علم سے فارم کے عملی حل تک۔",
+    "Dr Abdul Basit is the Managing Director of JS Feeds & Fodders in Hasilpur, and a practicing veterinary doctor with a background in livestock management. His clinical training and hands-on farm consultancy work directly inform how every JS product is formulated — from the silage fermentation process to the mineral mixtures blended for breeding season.":"ڈاکٹر عبدالباسط حاصل پور میں جے ایس فیڈز اینڈ فوڈرز کے منیجنگ ڈائریکٹر اور لائیوسٹاک مینجمنٹ کے پس منظر کے حامل ویٹرنری ڈاکٹر ہیں۔ ان کی طبی تربیت اور فارم پر عملی مشاورت جے ایس کی ہر مصنوعات کی تیاری میں رہنمائی کرتی ہے—سائیلیج کے خمیر کے عمل سے لے کر افزائشِ نسل کے موسم کے لیے منرل مکسچر تک۔",
+    "The JS Silage Wanda Factory produces and supplies silage, hay, wanda (compound feed) and mineral mixtures formulated for the specific needs of dairy cattle and goats — from milk yield and weight gain to breeding and growth.":"جے ایس سائیلیج ونڈہ فیکٹری ڈیری مویشیوں اور بکریوں کی مخصوص ضروریات کے مطابق سائیلیج، خشک چارہ، ونڈہ (مرکب خوراک) اور منرل مکسچر تیار اور فراہم کرتی ہے—دودھ کی پیداوار اور وزن میں اضافے سے لے کر افزائشِ نسل اور نشوونما تک۔",
+    "🌾 A+ Export Quality":"🌾 اعلیٰ برآمدی معیار",
+    "🐄 Dairy Nutrition":"🐄 ڈیری غذائیت",
+    "🐐 Goat Farm Consultancy":"🐐 بکریوں کے فارم کی مشاورت",
+    "🧪 Mineral Formulation":"🧪 منرل فارمولیشن",
+    "📍 Hasilpur, Punjab":"📍 حاصل پور، پنجاب",
+    "View Dr Abdul Basit's LinkedIn Profile":"ڈاکٹر عبدالباسط کا لنکڈ اِن پروفائل دیکھیں",
+    "View LinkedIn Profile":"لنکڈ اِن پروفائل دیکھیں",
+    "YouTube · Dairies & Goat Farm":"یوٹیوب · ڈیری اور بکری فارم",
+    "YouTube · Dr Abdul Basit":"یوٹیوب · ڈاکٹر عبدالباسط",
+    "In His Words":"ان کے اپنے الفاظ",
+    "Message from the Managing Director":"منیجنگ ڈائریکٹر کا پیغام",
+    "\"My vision for JS Feeds & Fodders is simple: to serve farmers with sincerity, quality and consistency. Livestock farming is built on daily decisions, and nutrition is one of the most important of them. We want to make dependable feed, fodder and mineral solutions accessible to cattle and goat farmers while continuing to learn from the farms we serve. Our goal is not only to supply products, but to build lasting relationships with farmers and contribute to healthier animals, stronger farms and a better livestock future.\"":"”جے ایس فیڈز اینڈ فوڈرز کے لیے میرا وژن سادہ ہے: کسانوں کی خدمت خلوص، معیار اور مستقل مزاجی سے کرنا۔ مویشی پالنا روزمرہ کے فیصلوں پر مبنی ہے، اور غذائیت ان میں سے ایک اہم ترین فیصلہ ہے۔ ہم کسانوں کو قابلِ اعتماد ونڈہ، چارہ اور منرل حل فراہم کرنا چاہتے ہیں، اور جن فارموں کی خدمت کرتے ہیں ان سے سیکھتے رہنا چاہتے ہیں۔ ہمارا مقصد صرف مصنوعات فراہم کرنا نہیں بلکہ کسانوں کے ساتھ دیرپا تعلقات قائم کرنا اور صحت مند جانوروں، مضبوط فارموں اور بہتر لائیوسٹاک مستقبل میں اپنا حصہ ڈالنا ہے۔“",
+    "— Dr Abdul Basit, Managing Director":"— ڈاکٹر عبدالباسط، منیجنگ ڈائریکٹر",
+    "Book a Farm Consultation":"فارم کنسلٹیشن بک کریں",
+    "Veterinary & Farm Consultancy":"ویٹرنری اور فارم کنسلٹنسی",
+    "Expert farm guidance, beyond feed and fodder.":"ونڈہ اور چارے سے بڑھ کر فارم کے لیے ماہر رہنمائی۔",
+    "JS Feeds & Fodders also offers professional veterinary and farm consultancy led by Dr Abdul Basit. Get practical guidance tailored to your livestock, management needs and farm goals.":"جے ایس فیڈز اینڈ فوڈرز ڈاکٹر عبدالباسط کی قیادت میں پیشہ ورانہ ویٹرنری اور فارم کنسلٹنسی بھی فراہم کرتا ہے۔ اپنے مویشیوں، انتظامی ضروریات اور فارم کے اہداف کے مطابق عملی رہنمائی حاصل کریں۔",
+    "Dairy Farm Management":"ڈیری فارم مینجمنٹ",
+    "Practical support for daily dairy operations, herd care and farm routines.":"ڈیری کے روزمرہ امور، ریوڑ کی دیکھ بھال اور فارم کے معمولات میں عملی معاونت۔",
+    "Goat Farm Consulting":"بکریوں کے فارم کی مشاورت",
+    "Guidance on goat-farm setup, management and production goals.":"بکریوں کے فارم کے قیام، انتظام اور پیداواری اہداف کے لیے رہنمائی۔",
+    "Livestock Health":"مویشیوں کی صحت",
+    "Veterinary guidance to support animal wellbeing and timely care decisions.":"جانوروں کی صحت اور بروقت دیکھ بھال کے فیصلوں کے لیے ویٹرنری رہنمائی۔",
+    "Feeding & Nutrition":"خوراک اور غذائیت",
+    "Feeding advice shaped around herd needs, growth and milk production.":"ریوڑ کی ضروریات، نشوونما اور دودھ کی پیداوار کے مطابق خوراک کا مشورہ۔",
+    "Breeding Management":"افزائشِ نسل کا انتظام",
+    "Support with breeding plans and managing herd development.":"افزائشِ نسل کے منصوبوں اور ریوڑ کی بہتری میں معاونت۔",
+    "Cattle Fattening":"مویشیوں کی فربہ کاری",
+    "Nutrition and management guidance for steady, healthy weight gain.":"مستقل اور صحت مند وزن بڑھانے کے لیے غذائیت اور انتظامی رہنمائی۔",
+    "Herd Health":"ریوڑ کی صحت",
+    "Build practical routines for monitoring and maintaining herd health.":"ریوڑ کی صحت کی نگرانی اور حفاظت کے لیے عملی معمولات بنائیں۔",
+    "Farm Profitability":"فارم کا منافع",
+    "Review farm costs and productivity to help guide better decisions.":"بہتر فیصلوں کے لیے فارم کے اخراجات اور پیداوار کا جائزہ۔",
+    "Contact Us":"ہم سے رابطہ کریں",
+    "From The Factory Floor":"فیکٹری کے اندر سے",
+    "Loaded, dispatched, delivered.":"لوڈنگ، روانگی اور ترسیل۔",
+    "Explore the livestock, fodder and feed that support dairy farms — alongside dispatch from JS Silage Wanda Factory.":"ڈیری فارموں کے لیے مویشی، چارہ اور ونڈہ دیکھیں، ساتھ ہی جے ایس سائیلیج ونڈہ فیکٹری سے ترسیل کے مناظر بھی۔",
+    "Dairy cattle feeding in a covered barn":"ڈھکے ہوئے باڑے میں مویشیوں کو خوراک",
+    "A close look at chopped silage":"کٹے ہوئے سائیلیج کا قریب سے نظارہ",
+    "Fresh forage served to the herd":"ریوڑ کے لیے تازہ چارہ",
+    "Harvesting crops for silage":"سائیلیج کے لیے فصل کی کٹائی",
+    "Stored fodder bales beside the fields":"کھیتوں کے قریب ذخیرہ شدہ چارے کی گانٹھیں",
+    "Bale-packed silage, ready for the farm":"گانٹھوں میں بند سائیلیج، فارم کے لیے تیار",
+    "JS Silage Wanda Factory, Hasilpur":"جے ایس سائیلیج ونڈہ فیکٹری، حاصل پور",
+    "Loading wanda bags at the Hasilpur factory":"حاصل پور فیکٹری میں ونڈہ کی بوریاں لوڈ کرتے ہوئے",
+    "Night dispatch — orders loaded for delivery":"رات کی ترسیل — آرڈرز روانگی کے لیے لوڈ",
+    "Night dispatch — loading JS Feeds bags for delivery":"رات کی ترسیل — جے ایس فیڈز کی بوریاں لوڈ کرتے ہوئے",
+    "JS Feeds bags ready for loading at the factory":"فیکٹری میں لوڈنگ کے لیے تیار جے ایس فیڈز کی بوریاں",
+    "Daytime loading at JS Silage Wanda Factory":"جے ایس سائیلیج ونڈہ فیکٹری میں دن کے وقت لوڈنگ",
+    "Livestock nutrition in action":"مویشیوں کی غذائیت عملی طور پر",
+    "Healthy cattle in green pasture":"سرسبز چراگاہ میں صحت مند مویشی",
+    "Healthy goats in a pasture":"چراگاہ میں صحت مند بکریاں",
+    "Healthy corn crop grown for premium animal feed":"اعلیٰ معیار کی جانوروں کی خوراک کے لیے اگائی گئی صحت مند مکئی",
+    "Farmer working with a livestock feed crop":"مویشیوں کی خوراک والی فصل پر کام کرتا کسان",
+    "Healthy dairy herd":"صحت مند ڈیری ریوڑ",
+    "Goat nutrition":"بکریوں کی غذائیت",
+    "Corn crops for premium feed":"اعلیٰ معیار کے ونڈے کے لیے مکئی کی فصل",
+    "Farm-to-feed care":"فارم سے خوراک تک دیکھ بھال",
+    "Visit Our Factory":"ہماری فیکٹری کا دورہ کریں",
+    "Product Range":"مصنوعات کی اقسام",
+    "Ask for Price":"قیمت معلوم کریں",
+    "View Cart":"کارٹ دیکھیں",
+    "Add to Cart":"کارٹ میں شامل کریں",
+    "Ask Price":"قیمت پوچھیں",
+    "Balanced wanda and compound feeds for dairy cattle, goats and growing stock.":"ڈیری مویشیوں، بکریوں اور بڑھتے جانوروں کے لیے متوازن ونڈہ اور مرکب خوراک۔",
+    "Nutritious silage, hay and straw for dependable everyday roughage.":"روزمرہ کی قابلِ اعتماد خوراک کے لیے غذائیت سے بھرپور سائیلیج، خشک چارہ اور بھوسہ۔",
+    "Targeted mineral and vitamin premixes for growth, milk yield and breeding.":"نشوونما، دودھ کی پیداوار اور افزائشِ نسل کے لیے مخصوص منرل اور وٹامن پری مکس۔",
+    "Your Cart":"آپ کا کارٹ",
+    "Order total":"آرڈر کی کل رقم",
+    "Price to confirm":"قیمت کی تصدیق ہونا باقی ہے",
+    "Our team will confirm the current price and delivery cost with you on WhatsApp.":"ہماری ٹیم واٹس ایپ پر موجودہ قیمت اور ترسیل کے اخراجات کی تصدیق کرے گی۔",
+    "Proceed to Checkout":"آرڈر مکمل کرنے کے لیے آگے بڑھیں",
+    "Complete Your Order":"اپنا آرڈر مکمل کریں",
+    "We'll send this straight to our WhatsApp — confirm final pricing and delivery there.":"آرڈر براہِ راست ہمارے واٹس ایپ پر بھیجا جائے گا—حتمی قیمت اور ترسیل کی تصدیق وہیں کریں۔",
+    "Full Name":"پورا نام",
+    "Phone Number":"فون نمبر",
+    "WhatsApp Number":"واٹس ایپ نمبر",
+    "Same as phone, if different":"اگر مختلف ہو تو درج کریں",
+    "Delivery timing, landmark, etc.":"ترسیل کا وقت، قریبی نشان وغیرہ",
+    "City":"شہر",
+    "Complete Delivery Address":"ترسیل کا مکمل پتہ",
+    "Payment Method":"ادائیگی کا طریقہ",
+    "Cash on Delivery":"کیش آن ڈیلیوری",
+    "Order Notes (optional)":"آرڈر سے متعلق نوٹ (اختیاری)",
+    "Delivery timing, landmark, etc.":"ترسیل کا وقت، قریبی نشان وغیرہ",
+    "Send Order via WhatsApp":"واٹس ایپ کے ذریعے آرڈر بھیجیں",
+    "Send via Email instead":"اس کے بجائے ای میل بھیجیں",
+    "Remove":"ہٹائیں",
+    "Your cart is empty.":"آپ کا کارٹ خالی ہے۔",
+    "Browse products and tap \"Add to Cart\".":"مصنوعات دیکھیں اور ”کارٹ میں شامل کریں“ دبائیں۔",
+    "About":"تعارف",
+    "Factory":"فیکٹری",
+    "Ask a question or request a price":"سوال پوچھیں یا قیمت معلوم کریں",
+    "Not sure what you need, or want a rate before ordering? Send us a quick message — it opens directly in WhatsApp.":"معلوم نہیں کیا درکار ہے یا آرڈر سے پہلے قیمت جاننا چاہتے ہیں؟ ہمیں مختصر پیغام بھیجیں—یہ براہِ راست واٹس ایپ میں کھلے گا۔",
+    "Your Name":"آپ کا نام",
+    "Product You're Asking About":"جس مصنوعات کے بارے میں پوچھنا ہے",
+    "General enquiry":"عمومی سوال",
+    "Message":"پیغام",
+    "e.g. What's the price for 10 bags of Diamond Milk Plus, delivered to Bahawalpur?":"مثلاً بہاولپور میں ڈائمنڈ ملک پلس کی 10 بوریوں کی ترسیل سمیت قیمت کیا ہے؟",
+    "Send on WhatsApp":"واٹس ایپ پر بھیجیں",
+    "Send by Email instead":"اس کے بجائے ای میل بھیجیں",
+    "What We Supply":"ہم کیا فراہم کرتے ہیں",
+    "Explore our feed, fodder and mineral range.":"ہمارے ونڈے، چارے اور منرل مصنوعات دیکھیں۔",
+    "Browse products by category, add items to your cart and check out on WhatsApp, or ask us for a current price.":"مصنوعات کو قسم کے مطابق دیکھیں، کارٹ میں شامل کرکے واٹس ایپ پر آرڈر کریں یا موجودہ قیمت معلوم کریں۔",
+    "Products and services":"مصنوعات اور خدمات",
+    "Feed & Fodder":"ونڈہ اور چارہ",
+    "Silage, alfalfa hay, Rhode grass, wheat straw and wanda for herd nutrition.":"ریوڑ کی غذائیت کے لیے سائیلیج، لوسن، روڈ گراس، گندم کا بھوسہ اور ونڈہ۔",
+    "Explore fodders →":"چارہ دیکھیں ←",
+    "Mineral and vitamin premixes for cattle, sheep and goats.":"گائے، بھیڑ اور بکریوں کے لیے منرل اور وٹامن پری مکس۔",
+    "View minerals →":"منرلز دیکھیں ←",
+    "Dairy Cattle":"ڈیری مویشی",
+    "Wanda and mineral products formulated around dairy herd needs.":"ڈیری ریوڑ کی ضروریات کے مطابق تیار کردہ ونڈہ اور منرل مصنوعات۔",
+    "View cattle feed →":"مویشیوں کا ونڈہ دیکھیں ←",
+    "Goats":"بکریاں",
+    "Goat-specific wanda, TMR and mineral products for different growth stages.":"مختلف مراحلِ نشوونما کے لیے بکریوں کا ونڈہ، ٹی ایم آر اور منرل مصنوعات۔",
+    "View goat products →":"بکریوں کی مصنوعات دیکھیں ←",
+    "Farm Services":"فارم کی خدمات",
+    "Veterinary-led farm consultancy from Dr Abdul Basit.":"ڈاکٹر عبدالباسط کی ویٹرنری رہنمائی میں فارم کنسلٹنسی۔",
+    "About our expertise →":"ہماری مہارت کے بارے میں ←",
+    "UAE Export":"متحدہ عرب امارات برآمد",
+    "A+ export-quality products with UAE export availability. Contact the team about supply.":"اعلیٰ برآمدی معیار کی مصنوعات متحدہ عرب امارات بھیجنے کے لیے دستیاب ہیں۔ فراہمی کے لیے رابطہ کریں۔",
+    "Export enquiry →":"برآمد کے بارے میں پوچھیں ←",
+    "Veterinary-led feed, fodder and mineral solutions for cattle and goat farms. Main factory: Dholan Wala Pull, Talhar Road, Hasilpur.":"گائے اور بکریوں کے فارموں کے لیے ویٹرنری رہنمائی میں ونڈہ، چارہ اور منرل حل۔ مرکزی فیکٹری: ڈھولن والا پل، تلہار روڈ، حاصل پور۔",
+    "Quick Links":"فوری روابط",
+    "Open daily · 09:00–18:00":"روزانہ کھلا · 09:00 تا 18:00",
+    "All rights reserved.":"جملہ حقوق محفوظ ہیں۔",
+    "Chat on WhatsApp":"واٹس ایپ پر بات کریں",
+    "Open cart":"کارٹ کھولیں",
+    "Google Reviews":"گوگل پر آراء",
+    "What Our Customers Say":"ہمارے گاہک کیا کہتے ہیں",
+    "Genuine reviews for JS Silage Wanda Factory, shown with their original wording from Google.":"جے ایس سائیلیج ونڈہ فیکٹری کے حقیقی تبصرے، گوگل پر اصل الفاظ میں۔",
+    "Rated 5.0 out of 5 from 3 Google reviews":"گوگل کے 3 تبصروں میں سے 5.0 کی درجہ بندی",
+    "5 out of 5 stars":"5 میں سے 5 ستارے",
+    "3 Google reviews":"گوگل کے 3 تبصرے",
+    "Very nice experience":"بہت اچھا تجربہ",
+    "Best quality":"بہترین معیار",
+    "5-star rating · no written comment":"5 ستاروں کی درجہ بندی · کوئی تحریری تبصرہ نہیں",
+    "Google reviewer · a year ago":"گوگل صارف · ایک سال پہلے",
+    "Google reviewer · 5 months ago":"گوگل صارف · 5 ماہ پہلے",
+    "View on Google ↗":"گوگل پر دیکھیں ↗",
+    "Why Farmers Choose Us":"کسان ہمیں کیوں منتخب کرتے ہیں",
+    "Quality, expertise and service for the long run.":"دیرپا معیار، مہارت اور خدمت۔",
+    "Quality Products":"معیاری مصنوعات",
+    "A+ quality silage, hay, wanda and mineral products for livestock nutrition.":"مویشیوں کی غذائیت کے لیے اعلیٰ معیار کا سائیلیج، خشک چارہ، ونڈہ اور منرل مصنوعات۔",
+    "Veterinary Expertise":"ویٹرنری مہارت",
+    "Product guidance shaped by Dr Abdul Basit’s veterinary and livestock-management experience.":"ڈاکٹر عبدالباسط کے ویٹرنری اور لائیوسٹاک مینجمنٹ کے تجربے پر مبنی مصنوعات کی رہنمائی۔",
+    "Feed for Every Herd Stage":"ریوڑ کے ہر مرحلے کے لیے خوراک",
+    "From growing calves and goats to milking and breeding herds, choose from wanda, silage, hay and mineral support suited to changing herd needs.":"بڑھتے بچھڑوں اور بکریوں سے لے کر دودھ دینے اور افزائشِ نسل والے ریوڑ تک، بدلتی ضروریات کے مطابق ونڈہ، سائیلیج، خشک چارہ اور منرل منتخب کریں۔",
+    "Reliable Supply":"قابلِ اعتماد فراہمی",
+    "Daily dispatch from Hasilpur and Gojra, backed by warehouse partners across Pakistan and direct farmer support.":"حاصل پور اور گوجرہ سے روزانہ ترسیل، پاکستان بھر میں گودام شراکت داروں اور کسانوں کی براہِ راست معاونت کے ساتھ۔",
+    "Practical Farmer Support":"کسانوں کے لیے عملی معاونت",
+    "Get help with product questions, current prices and order guidance from a team that understands livestock farming.":"لائیوسٹاک فارمنگ کو سمجھنے والی ٹیم سے مصنوعات، موجودہ قیمتوں اور آرڈر کے بارے میں رہنمائی حاصل کریں۔",
+    "Export Capability":"برآمد کی سہولت",
+    "Export-quality products with UAE export availability. Contact us about your order.":"برآمدی معیار کی مصنوعات متحدہ عرب امارات بھیجنے کے لیے دستیاب ہیں۔ آرڈر کے لیے رابطہ کریں۔",
+    "Our Process":"ہمارا طریقۂ کار",
+    "Farm → Factory → Your Farm.":"فارم → فیکٹری → آپ کا فارم۔",
+    "From carefully grown crops to precision-blended feeds — delivered fresh to dairy and goat farms across Pakistan.":"احتیاط سے اگائی گئی فصلوں سے متوازن ونڈے تک—پاکستان بھر کے ڈیری اور بکریوں کے فارموں میں تازہ ترسیل۔",
+    "Farm Cultivation":"فارم میں کاشت",
+    "Corn, alfalfa and Rhode grass grown from quality seed under optimal conditions — the foundation of every JS product.":"موزوں حالات میں معیاری بیج سے اگائی گئی مکئی، لوسن اور روڈ گراس—ہر جے ایس مصنوعات کی بنیاد۔",
+    "Factory Processing":"فیکٹری میں تیاری",
+    "Precision cutting, fermentation, blending and packaging at JS Silage Wanda Factory — formulated by Dr Abdul Basit.":"جے ایس سائیلیج ونڈہ فیکٹری میں درست کٹائی، خمیر، آمیزش اور پیکنگ—ڈاکٹر عبدالباسط کے تیار کردہ فارمولے کے مطابق۔",
+    "Delivery to Your Farm":"آپ کے فارم تک ترسیل",
+    "Same-day and overnight dispatch from Hasilpur and Gojra — reaching warehouse partners from Islamabad to Rahim Yar Khan.":"حاصل پور اور گوجرہ سے اسی روز اور راتوں رات روانگی—اسلام آباد سے رحیم یار خان تک گودام شراکت داروں کے ذریعے۔",
+    "Clear answers about our products and services.":"ہماری مصنوعات اور خدمات کے واضح جوابات۔",
+    "These answers reflect information published on the JS Feeds & Fodders website. For current prices or order details, contact the team directly.":"یہ جوابات جے ایس فیڈز اینڈ فوڈرز کی ویب سائٹ پر شائع معلومات پر مبنی ہیں۔ موجودہ قیمت یا آرڈر کی تفصیل کے لیے براہِ راست رابطہ کریں۔",
+    "Products & livestock nutrition":"مصنوعات اور مویشیوں کی غذائیت",
+    "What products does JS Feeds & Fodders offer?":"جے ایس فیڈز اینڈ فوڈرز کون سی مصنوعات فراہم کرتا ہے؟",
+    "The listed range includes JS Silage, alfalfa hay, Rhode grass hay, wheat straw, wanda/compound feeds for cattle and goats, and mineral-vitamin premixes.":"مصنوعات میں جے ایس سائیلیج، لوسن کا خشک چارہ، روڈ گراس، گندم کا بھوسہ، گائے اور بکریوں کے لیے ونڈہ/مرکب خوراک اور منرل و وٹامن پری مکس شامل ہیں۔",
+    "What is JS Silage, and what pack sizes are listed?":"جے ایس سائیلیج کیا ہے اور کون سے پیک دستیاب ہیں؟",
+    "The website describes JS Silage as 100% pure corn silage, chaffed, made with inoculant and properly fermented. It is listed in 45kg bags or 80kg bales.":"ویب سائٹ کے مطابق جے ایس سائیلیج 100 فیصد خالص مکئی کا سائیلیج ہے، جو کٹا ہوا، انوکولنٹ کے ساتھ تیار اور مکمل طور پر خمیر شدہ ہے۔ یہ 45 کلو کی بوریوں یا 80 کلو کی گانٹھوں میں دستیاب ہے۔",
+    "Which wanda feeds are listed for dairy cattle and goats?":"ڈیری مویشیوں اور بکریوں کے لیے کون سا ونڈہ دستیاب ہے؟",
+    "JS Diamond Milk Plus is listed as wanda/compound feed for dairy animals. Goat products listed include JS Goats Special Wanda, JS Qurbani Special Wanda, JS Special Goats Kids Super Wanda and JS Special TMR for Goats; the product pages describe their intended livestock and uses.":"ڈیری جانوروں کے لیے جے ایس ڈائمنڈ ملک پلس ونڈہ/مرکب خوراک دستیاب ہے۔ بکریوں کے لیے جے ایس گوٹس اسپیشل ونڈہ، جے ایس قربانی اسپیشل ونڈہ، جے ایس اسپیشل گوٹس کڈز سپر ونڈہ اور جے ایس اسپیشل ٹی ایم آر دستیاب ہیں؛ مصنوعات کے صفحات میں ان کے استعمال کی تفصیل ہے۔",
+    "Which hay and fodder products are available?":"کون سا خشک چارہ اور چارے کی مصنوعات دستیاب ہیں؟",
+    "The listed hay and roughage products are JS Alfalfa Hay, JS Rhode Grass Hay and JS Wheat Straw. The website describes alfalfa as protein-rich forage for dairy cattle and goats, Rhode grass as roughage, and wheat straw as roughage.":"خشک چارے کی مصنوعات میں جے ایس الفالفا ہی، جے ایس روڈ گراس ہی اور جے ایس ویٹ اسٹرا شامل ہیں۔ الفالفا پروٹین سے بھرپور چارہ ہے جبکہ روڈ گراس اور گندم کا بھوسہ ریشہ دار خوراک ہیں۔",
+    "What mineral premixes are listed?":"کون سے منرل پری مکس دستیاب ہیں؟",
+    "The range lists a 25kg mineral-vitamin premix for sheep and goats, and a 25kg mineral-vitamin premix for cattle. Their product descriptions state the intended livestock and listed nutritional support.":"مصنوعات میں بھیڑ اور بکریوں کے لیے 25 کلو کا منرل وٹامن پری مکس اور مویشیوں کے لیے 25 کلو کا منرل وٹامن پری مکس شامل ہے۔",
+    "Orders, WhatsApp & delivery":"آرڈرز، واٹس ایپ اور ترسیل",
+    "How can I ask for a product price or place an order?":"مصنوعات کی قیمت کیسے پوچھیں یا آرڈر کیسے دیں؟",
+    "Product prices are shown as “Ask for Price.” You can use a product’s Ask Price button, add products to the cart and proceed to checkout, or send an enquiry through the website’s WhatsApp/contact options. The team confirms current prices and delivery cost on WhatsApp.":"مصنوعات کی قیمت کے لیے ”قیمت معلوم کریں“ کا بٹن استعمال کریں، مصنوعات کارٹ میں شامل کرکے چیک آؤٹ کریں یا ویب سائٹ کے واٹس ایپ/رابطہ اختیارات سے سوال بھیجیں۔ ٹیم واٹس ایپ پر موجودہ قیمت اور ترسیل کے اخراجات کی تصدیق کرے گی۔",
+    "How does checkout work, and what payment method is listed?":"چیک آؤٹ کیسے ہوتا ہے اور ادائیگی کا کون سا طریقہ ہے؟",
+    "Checkout collects your contact and delivery details and sends the order to the team through WhatsApp. The checkout form lists Cash on Delivery as its payment method.":"چیک آؤٹ میں آپ کے رابطے اور ترسیل کی تفصیلات لی جاتی ہیں اور آرڈر واٹس ایپ کے ذریعے ٹیم کو بھیجا جاتا ہے۔ ادائیگی کا طریقہ کیش آن ڈیلیوری ہے۔",
+    "What does the website say about dispatch?":"ترسیل کے بارے میں ویب سائٹ کیا بتاتی ہے؟",
+    "The website states that same-day and overnight dispatch is available from Hasilpur and Gojra. It does not state that arrival at every destination is guaranteed within those periods; confirm delivery options and cost with the team.":"ویب سائٹ کے مطابق حاصل پور اور گوجرہ سے اسی روز اور راتوں رات آرڈر روانہ کیے جا سکتے ہیں۔ ہر مقام پر اسی مدت میں پہنچنے کی ضمانت نہیں دی گئی؛ ترسیل کے وقت اور اخراجات کی ٹیم سے تصدیق کریں۔",
+    "Where are the factories and warehouse locations?":"فیکٹریاں اور گودام کہاں واقع ہیں؟",
+    "The listed factory locations are Hasilpur (JS Silage Wanda Factory, Dholan Wala Pull, Talhar Road) and Gojra, Punjab. Warehouse partners are listed in Tarnol/Islamabad, Rawat/Rawalpindi, Chakbili Road, Kohat and Zahir Pir/Rahim Yar Khan. Contact the team for the full Gojra street address.":"فیکٹریاں حاصل پور (جے ایس سائیلیج ونڈہ فیکٹری، ڈھولن والا پل، تلہار روڈ) اور گوجرہ، پنجاب میں ہیں۔ گودام شراکت دار ترنول/اسلام آباد، روات/راولپنڈی، چک بیلی روڈ، کوہاٹ اور ظاہر پیر/رحیم یار خان میں ہیں۔ گوجرہ کا مکمل پتہ لینے کے لیے رابطہ کریں۔",
+    "Consultancy, visits & export":"کنسلٹنسی، دورے اور برآمد",
+    "Does Dr Abdul Basit provide farm consultancy?":"کیا ڈاکٹر عبدالباسط فارم کنسلٹنسی فراہم کرتے ہیں؟",
+    "Yes. The website lists Dairy Farm Management, Goat Farm Consulting, Livestock Health, Feeding & Nutrition, Breeding Management, Cattle Fattening, Herd Health and Farm Profitability consultancy.":"جی ہاں۔ ویب سائٹ پر ڈیری فارم مینجمنٹ، بکری فارم کنسلٹنگ، مویشیوں کی صحت، خوراک و غذائیت، افزائشِ نسل، مویشیوں کی فربہ کاری، ریوڑ کی صحت اور فارم کے منافع کی کنسلٹنسی درج ہے۔",
+    "Can I visit a factory?":"کیا میں فیکٹری کا دورہ کر سکتا ہوں؟",
+    "The website includes a Factory Visit gallery, but does not publish walk-in hours or visitor arrangements. Please ":"ویب سائٹ پر فیکٹری کے دورے کی تصاویر ہیں، لیکن آنے کے اوقات یا انتظامات درج نہیں۔ براہِ کرم ",
+    "contact the team":"ٹیم سے رابطہ کریں",
+    " to ask before planning a visit.":" تاکہ دورے کی منصوبہ بندی سے پہلے معلومات لے سکیں۔",
+    "Does the website mention export availability?":"کیا ویب سائٹ پر برآمد کی سہولت کا ذکر ہے؟",
+    "Yes. The website mentions UAE export availability for its export-quality products. Contact the team to enquire about product and order details.":"جی ہاں۔ ویب سائٹ پر برآمدی معیار کی مصنوعات متحدہ عرب امارات بھیجنے کی سہولت درج ہے۔ مصنوعات اور آرڈر کی تفصیل کے لیے رابطہ کریں۔",
+    "What are the listed business hours?":"کاروبار کے اوقات کیا ہیں؟",
+    "The contact information lists Monday–Sunday, 09:00–18:00. You can reach the team at ":"رابطے کی معلومات کے مطابق کاروبار پیر تا اتوار، 09:00 سے 18:00 تک کھلا ہے۔ ٹیم سے اس نمبر پر رابطہ کریں: ",
+    " or ":" یا ",
+    "Need help with a product, order or farm consultancy enquiry?":"کسی مصنوعات، آرڈر یا فارم کنسلٹنسی کے بارے میں مدد چاہیے؟",
+    "Where To Find Us":"ہمیں کہاں تلاش کریں",
+    "Our Network in Pakistan":"پاکستان میں ہمارا نیٹ ورک",
+    "From our factory floor to warehouse partners across the country, here's where you can reach JS Feeds & Fodders.":"ہماری فیکٹری سے لے کر ملک بھر کے گودام شراکت داروں تک، یہاں آپ جے ایس فیڈز اینڈ فوڈرز تک پہنچ سکتے ہیں۔",
+    "🏭 Main Factory Locations":"🏭 مرکزی فیکٹری کے مقامات",
+    "Head Office & Factory":"مرکزی دفتر اور فیکٹری",
+    "Manager":"منیجر",
+    "Phone":"فون",
+    "📦 Warehouse Locations":"📦 گوداموں کے مقامات",
+    "Visit, Order or Ask a Question":"دورہ کریں، آرڈر دیں یا سوال پوچھیں",
+    "Get in touch with the team.":"ہماری ٹیم سے رابطہ کریں۔",
+    "Led by Dr Abdul Basit, practicing veterinary doctor and farm consultant.":"پریکٹس کرنے والے ویٹرنری ڈاکٹر اور فارم کنسلٹنٹ ڈاکٹر عبدالباسط کی قیادت میں۔",
+    "Factories in Hasilpur and Gojra, warehouse partners across Pakistan, and UAE export availability.":"حاصل پور اور گوجرہ میں فیکٹریاں، پاکستان بھر میں گودام شراکت دار اور متحدہ عرب امارات برآمد کی سہولت۔",
+    "From our factory floor to warehouse partners across the country, here's where you can reach JS Feeds & Fodders.":"ہماری فیکٹری سے لے کر ملک بھر کے گودام شراکت داروں تک، یہاں آپ جے ایس فیڈز اینڈ فوڈرز تک پہنچ سکتے ہیں۔",
+    "Gojra, Punjab — for a full street address, contact our team directly.":"گوجرہ، پنجاب — مکمل سڑک کا پتہ لینے کے لیے براہِ راست ہماری ٹیم سے رابطہ کریں۔",
+    "Review farm costs and productivity to help guide better decisions.":"بہتر فیصلوں میں رہنمائی کے لیے فارم کے اخراجات اور پیداوار کا جائزہ لیں۔",
+    "Same-day and overnight dispatch from Hasilpur and Gojra — reaching warehouse partners from Islamabad to Rahim Yar Khan.":"حاصل پور اور گوجرہ سے اسی روز اور راتوں رات روانگی—اسلام آباد سے رحیم یار خان تک گودام شراکت داروں کے ذریعے۔",
+    "Veterinary-led farm consultancy from Dr Abdul Basit.":"ڈاکٹر عبدالباسط کی ویٹرنری رہنمائی میں فارم کنسلٹنسی۔",
+    "Export-quality products with UAE export availability. Contact us about your order.":"برآمدی معیار کی مصنوعات متحدہ عرب امارات بھیجنے کے لیے دستیاب ہیں۔ اپنے آرڈر کے لیے رابطہ کریں۔",
+    "© 2026 JS Feeds & Fodders — Dr Abdul Basit, Hasilpur. All rights reserved.":"© 2026 جے ایس فیڈز اینڈ فوڈرز — ڈاکٹر عبدالباسط، حاصل پور۔ جملہ حقوق محفوظ ہیں۔",
+    "3 Google reviews":"گوگل کے 3 تبصرے",
+    "5-star rating · no written comment":"5 ستاروں کی درجہ بندی · کوئی تحریری تبصرہ نہیں",
+    "A farm-side view of livestock nutrition":"فارم پر مویشیوں کی غذائیت کا منظر",
+    "A+ export-quality products with UAE export availability. Contact the team about supply.":"اعلیٰ برآمدی معیار کی مصنوعات متحدہ عرب امارات بھیجنے کے لیے دستیاب ہیں۔ فراہمی کے لیے رابطہ کریں۔",
+    "A+ quality products, fair rates and direct help with product and order questions.":"اعلیٰ معیار کی مصنوعات، مناسب قیمتیں اور مصنوعات و آرڈرز سے متعلق براہِ راست معاونت۔",
+    "A+ quality silage, hay, wanda and mineral products for livestock nutrition.":"مویشیوں کی غذائیت کے لیے اعلیٰ معیار کا سائیلیج، خشک چارہ، ونڈہ اور منرل مصنوعات۔",
+    "Build practical routines for monitoring and maintaining herd health.":"ریوڑ کی صحت کی نگرانی اور حفاظت کے لیے عملی معمولات بنائیں۔",
+    "The contact information lists Monday–Sunday, 09:00–18:00. You can reach the team at ":"رابطے کی معلومات کے مطابق کاروبار پیر تا اتوار، 09:00 سے 18:00 تک کھلا ہے۔ ٹیم سے یہاں رابطہ کریں: ",
+    "These answers reflect information published on the JS Feeds & Fodders website. For current prices or order details, contact the team directly.":"یہ جوابات جے ایس فیڈز اینڈ فوڈرز کی ویب سائٹ پر شائع معلومات پر مبنی ہیں۔ موجودہ قیمت یا آرڈر کی تفصیل کے لیے براہِ راست رابطہ کریں۔",
+    "The website includes a Factory Visit gallery, but does not publish walk-in hours or visitor arrangements. Please ":"ویب سائٹ پر فیکٹری کے دورے کی تصاویر ہیں، لیکن آنے کے اوقات یا انتظامات درج نہیں۔ براہِ کرم ",
+    "The website states that same-day and overnight dispatch is available from Hasilpur and Gojra. It does not state that arrival at every destination is guaranteed within those periods; confirm delivery options and cost with the team.":"ویب سائٹ کے مطابق حاصل پور اور گوجرہ سے اسی روز اور راتوں رات آرڈر روانہ کیے جا سکتے ہیں۔ ہر مقام پر اسی مدت میں پہنچنے کی ضمانت نہیں دی گئی؛ ترسیل کے وقت اور اخراجات کی ٹیم سے تصدیق کریں۔",
+    "The listed factory locations are Hasilpur (JS Silage Wanda Factory, Dholan Wala Pull, Talhar Road) and Gojra, Punjab. Warehouse partners are listed in Tarnol/Islamabad, Rawat/Rawalpindi, Chakbili Road, Kohat and Zahir Pir/Rahim Yar Khan. Contact the team for the full Gojra street address.":"فیکٹریاں حاصل پور (جے ایس سائیلیج ونڈہ فیکٹری، ڈھولن والا پل، تلہار روڈ) اور گوجرہ، پنجاب میں ہیں۔ گودام شراکت دار ترنول/اسلام آباد، روات/راولپنڈی، چک بیلی روڈ، کوہاٹ اور ظاہر پیر/رحیم یار خان میں ہیں۔ گوجرہ کا مکمل پتہ لینے کے لیے رابطہ کریں۔",
+    "The listed hay and roughage products are JS Alfalfa Hay, JS Rhode Grass Hay and JS Wheat Straw. The website describes alfalfa as protein-rich forage for dairy cattle and goats, Rhode grass as roughage, and wheat straw as roughage.":"خشک چارے کی مصنوعات میں جے ایس الفالفا ہی، جے ایس روڈ گراس ہی اور جے ایس ویٹ اسٹرا شامل ہیں۔ الفالفا پروٹین سے بھرپور چارہ ہے جبکہ روڈ گراس اور گندم کا بھوسہ ریشہ دار خوراک ہیں۔",
+    "The listed range includes JS Silage, alfalfa hay, Rhode grass hay, wheat straw, wanda/compound feeds for cattle and goats, and mineral-vitamin premixes.":"مصنوعات میں جے ایس سائیلیج، الفالفا خشک چارہ، روڈ گراس خشک چارہ، گندم کا بھوسہ، گائے اور بکریوں کے لیے ونڈہ/مرکب خوراک اور منرل و وٹامن پری مکس شامل ہیں۔",
+    "The range lists a 25kg mineral-vitamin premix for sheep and goats, and a 25kg mineral-vitamin premix for cattle. Their product descriptions state the intended livestock and listed nutritional support.":"مصنوعات میں بھیڑ اور بکریوں کے لیے 25 کلو کا منرل و وٹامن پری مکس اور مویشیوں کے لیے 25 کلو کا منرل و وٹامن پری مکس شامل ہے۔",
+    "A+":"اعلیٰ معیار",
+    "Pakistan":"پاکستان",
+    "Hasilpur":"حاصل پور",
+    "Gojra":"گوجرہ",
+    "Rawat, Rawalpindi":"روات، راولپنڈی",
+    "Tarnol, Islamabad":"ترنول، اسلام آباد",
+    "Zahir Pir":"ظاہر پیر",
+    "Zahir Pir, Rahim Yar Khan":"ظاہر پیر، رحیم یار خان",
+    "Kohat":"کوہاٹ",
+    "Kohat, Khyber Pakhtunkhwa":"کوہاٹ، خیبر پختونخوا",
+    "Chakbili Road":"چک بیلی روڈ",
+    "Benazir Chowk, Tarnol":"بینظیر چوک، ترنول",
+    "Dhok Major, Kalar Syedan Road":"ڈھوک میجر، کلر سیداں روڈ",
+    "Meelum Stop":"میلم اسٹاپ",
+    "Hasilpur · Gojra · 5 Warehouse Points":"حاصل پور · گوجرہ · 5 گودام",
+    "Hasilpur · Gojra · Rawalpindi":"حاصل پور · گوجرہ · راولپنڈی",
+    "Head Office & Factory":"مرکزی دفتر اور فیکٹری",
+    "Factory":"فیکٹری",
+    "Main Factory":"مرکزی فیکٹری",
+    "Manager":"منیجر",
+    "Phone":"فون",
+    "Email":"ای میل",
+    "Dairy cattle & goat nutrition":"ڈیری مویشیوں اور بکریوں کی غذائیت",
+    "Dairy cattle feeding in a covered barn":"ڈھکے ہوئے باڑے میں مویشیوں کو خوراک",
+    "Days Open Weekly":"ہفتے کے ساتوں دن کھلا",
+    "Dhok Major, Kalar Syedan Road":"ڈھوک میجر، کلر سیداں روڈ",
+    "Dairy Cattle":"ڈیری مویشی",
+    "Farm Consultancy":"فارم کنسلٹنسی",
+    "From our factory floor to warehouse partners across the country, here's where you can reach JS Feeds & Fodders.":"ہماری فیکٹری سے لے کر ملک بھر کے گودام شراکت داروں تک، یہاں آپ جے ایس فیڈز اینڈ فوڈرز تک پہنچ سکتے ہیں۔",
+    "Full Name":"پورا نام",
+    "Led by Dr Abdul Basit, practicing veterinary doctor and farm consultant.":"پریکٹس کرنے والے ویٹرنری ڈاکٹر اور فارم کنسلٹنٹ ڈاکٹر عبدالباسط کی قیادت میں۔",
+    "Main Factory":"مرکزی فیکٹری",
+    "Monday – Sunday":"پیر تا اتوار",
+    "Our Network in Pakistan":"پاکستان میں ہمارا نیٹ ورک",
+    "Open daily · 09:00–18:00":"روزانہ کھلا · 09:00 تا 18:00",
+    "Our Process":"ہمارا طریقۂ کار",
+    "Product guidance shaped by Dr Abdul Basit’s veterinary and livestock-management experience.":"ڈاکٹر عبدالباسط کے ویٹرنری اور لائیوسٹاک مینجمنٹ کے تجربے پر مبنی مصنوعات کی رہنمائی۔",
+    "Silage, alfalfa hay, Rhode grass, wheat straw and wanda for herd nutrition.":"ریوڑ کی غذائیت کے لیے سائیلیج، الفالفا خشک چارہ، روڈ گراس، گندم کا بھوسہ اور ونڈہ۔",
+    "Stored fodder bales beside the fields":"کھیتوں کے قریب ذخیرہ شدہ چارے کی گانٹھیں",
+    "Support with breeding plans and managing herd development.":"افزائشِ نسل کے منصوبوں اور ریوڑ کی بہتری میں معاونت۔",
+    "The JS Silage Wanda Factory produces and supplies silage, hay, wanda (compound feed) and mineral mixtures formulated for the specific needs of dairy cattle and goats — from milk yield and weight gain to breeding and growth.":"جے ایس سائیلیج ونڈہ فیکٹری ڈیری مویشیوں اور بکریوں کی مخصوص ضروریات کے مطابق سائیلیج، خشک چارہ، ونڈہ (مرکب خوراک) اور منرل مکسچر تیار اور فراہم کرتی ہے—دودھ کی پیداوار اور وزن میں اضافے سے لے کر افزائشِ نسل اور نشوونما تک۔",
+    "Veterinary Expertise":"ویٹرنری مہارت",
+    "Veterinary guidance to support animal wellbeing and timely care decisions.":"جانوروں کی صحت اور بروقت دیکھ بھال کے فیصلوں کے لیے ویٹرنری رہنمائی۔",
+    "View cattle feed →":"مویشیوں کا ونڈہ دیکھیں ←",
+    "View goat products →":"بکریوں کی مصنوعات دیکھیں ←",
+    "Wanda and mineral products formulated around dairy herd needs.":"ڈیری ریوڑ کی ضروریات کے مطابق تیار کردہ ونڈہ اور منرل مصنوعات۔",
+    "What Our Customers Say":"ہمارے گاہک کیا کہتے ہیں",
+    "What We Supply":"ہم کیا فراہم کرتے ہیں",
+    "Zahir Pir":"ظاہر پیر",
+    "Managing Director · Dr Abdul Basit":"منیجنگ ڈائریکٹر · ڈاکٹر عبدالباسط",
+    "Your Cart":"آپ کا کارٹ",
+    "Your Name":"آپ کا نام",
+    "or":"یا",
+    "to UAE":"متحدہ عرب امارات تک",
+    "premium feed":"اعلیٰ معیار کا چارہ",
+    "straight from the farm.":"براہِ راست فارم سے۔",
+    "stronger dairy & goats":"صحت مند دودھ دینے والے جانور اور بکریاں",
+    "The contact information lists Monday–Sunday, 09:00–18:00. You can reach the team at":"رابطے کی معلومات کے مطابق کاروبار پیر تا اتوار، 09:00 سے 18:00 تک کھلا ہے۔ ٹیم سے یہاں رابطہ کریں:",
+    "The website includes a Factory Visit gallery, but does not publish walk-in hours or visitor arrangements. Please":"ویب سائٹ پر فیکٹری کے دورے کی تصاویر ہیں، لیکن آنے کے اوقات یا انتظامات درج نہیں۔ براہِ کرم",
+    "to ask before planning a visit.":"دورے کی منصوبہ بندی سے پہلے معلومات لیں۔",
+    "“Best quality”":"”بہترین معیار“",
+    "“Very nice experience”":"”بہت اچھا تجربہ“",
+    "Open Now":"ابھی کھلا ہے",
+    "Main Factory":"مرکزی فیکٹری",
+    "Phone / WhatsApp":"فون / واٹس ایپ",
+    "Email":"ای میل",
+    "Hours — Open 7 Days":"اوقات — ہفتے کے ساتوں دن کھلا",
+    "Monday – Sunday":"پیر تا اتوار",
+    "JS Silage Wanda Factory location":"جے ایس سائیلیج ونڈہ فیکٹری کا مقام",
+    "All fields":"تمام خانے",
+    "Feed & Fodder":"ونڈہ اور چارہ",
+    "Home":"صفحۂ اول",
+    "Factory Visit":"فیکٹری کا دورہ",
+    "Location":"مقام",
+    "Why Choose Us":"ہمیں کیوں منتخب کریں",
+    "Frequently Asked Questions":"اکثر پوچھے جانے والے سوالات",
+    "Facebook":"فیس بک",
+    "Instagram":"انسٹاگرام",
+    "TikTok":"ٹک ٹاک",
+    "YouTube":"یوٹیوب",
+    "Email":"ای میل",
+    "JS Feeds & Fodders logo":"جے ایس فیڈز اینڈ فوڈرز کا لوگو",
+    "Dr Abdul Basit, Managing Director of JS Feeds & Fodders":"جے ایس فیڈز اینڈ فوڈرز کے منیجنگ ڈائریکٹر ڈاکٹر عبدالباسط",
+    "Dairy cattle eating beside a tractor harvesting silage crops at sunset":"غروبِ آفتاب کے وقت سائیلیج کی فصل کاٹتے ٹریکٹر کے پاس چارہ کھاتے مویشی",
+    "Dairy cattle eating fodder beside green pasture":"سرسبز چراگاہ کے پاس چارہ کھاتے ڈیری مویشی",
+    "Healthy dairy cattle fed with JS nutrition":"جے ایس غذائیت سے صحت مند ڈیری مویشی",
+    "Healthy goats supported by JS feed":"جے ایس ونڈے سے مستفید صحت مند بکریاں",
+    "A colorful assortment of grains used in livestock feed":"مویشیوں کی خوراک میں استعمال ہونے والے مختلف رنگوں کے اناج",
+    "Dairy cattle eating feed along a covered barn feeding line":"ڈھکے ہوئے باڑے میں خوراک کھاتے مویشی",
+    "Close-up of chopped silage with visible grain and crop pieces":"اناج اور فصل کے ٹکڑوں سمیت کٹے ہوئے سائیلیج کا قریب سے منظر",
+    "Cows eating forage in a clean, bright livestock barn":"صاف اور روشن باڑے میں چارہ کھاتی گائیں",
+    "Corn silage crop being harvested by a forage harvester":"فورج ہارویسٹر کے ذریعے کاٹی جاتی مکئی کی سائیلیج فصل",
+    "Rows of wrapped hay bales beside a green fodder field":"سبز چارے کے کھیت کے پاس لپٹی ہوئی خشک چارے کی قطاریں",
+    "JS Silage bales, properly fermented and wrapped":"مکمل خمیر شدہ اور لپٹی ہوئی جے ایس سائیلیج گانٹھیں",
+    "Daytime loading at JS Silage Wanda Factory, Hasilpur":"حاصل پور کی جے ایس سائیلیج ونڈہ فیکٹری میں دن کے وقت لوڈنگ",
+    "Cattle feeding beside a tractor harvesting silage crops at sunset":"غروبِ آفتاب کے وقت سائیلیج فصل کاٹتے ٹریکٹر کے پاس چارہ کھاتے مویشی",
+    "JS Silage Wanda Factory in Hasilpur with silage products displayed outside":"حاصل پور کی جے ایس سائیلیج ونڈہ فیکٹری، جہاں باہر سائیلیج مصنوعات رکھی ہیں",
+    "Night dispatch truck loaded with JS Feeds products":"جے ایس فیڈز کی مصنوعات سے لدا رات کی ترسیل کا ٹرک",
+    "Your cart is empty.":"آپ کا کارٹ خالی ہے۔",
+    "This field is required":"یہ خانہ پُر کرنا ضروری ہے",
+    "JS Silage":"جے ایس سائیلیج",
+    "JS Alfalfa Hay":"جے ایس الفالفا ہی",
+    "JS Diamond Milk Plus":"جے ایس ڈائمنڈ ملک پلس",
+    "JS Gold Meat Plus":"جے ایس گولڈ میٹ پلس",
+    "JS Goats Special Wanda":"جے ایس گوٹس اسپیشل ونڈہ",
+    "JS Qurbani Special Wanda":"جے ایس قربانی اسپیشل ونڈہ",
+    "JS Special Goats Kids Super Wanda":"جے ایس اسپیشل گوٹس کڈز سپر ونڈہ",
+    "JS Special TMR for Goats":"جے ایس اسپیشل ٹی ایم آر فار گوٹس",
+    "JS Rhode Grass Hay":"جے ایس روڈ گراس ہی",
+    "JS Wheat Straw":"جے ایس ویٹ اسٹرا",
+    "JS Special Mineral Pre Mix for Goats":"جے ایس اسپیشل منرل پری مکس فار گوٹس",
+    "JS Special Mineral Pre Mix for Cow":"جے ایس اسپیشل منرل پری مکس فار کاؤ",
+    "Hay & Straw":"خشک چارہ اور بھوسہ",
+    "Silage":"سائیلیج",
+    "Hay":"خشک چارہ",
+    "Wanda":"ونڈہ",
+    "100% pure corn silage — complete chaffed, bunker-ready, packed with nutrition and energy. Made with inoculant, properly fermented. Available in 45kg bags or 80kg bales.":"100 فیصد خالص مکئی کا سائیلیج—مکمل کٹا ہوا، غذائیت اور توانائی سے بھرپور۔ انوکولنٹ کے ساتھ تیار اور اچھی طرح خمیر شدہ۔ 45 کلو کی بوریوں یا 80 کلو کی گانٹھوں میں دستیاب۔",
+    "Lush green, export-quality alfalfa hay — a protein-rich staple forage for dairy cattle and goats.":"سرسبز، برآمدی معیار کا الفالفا خشک چارہ—ڈیری مویشیوں اور بکریوں کے لیے پروٹین سے بھرپور بنیادی خوراک۔",
+    "Prepared from export-quality ingredients — energy-rich feed that boosts milk output in dairy animals.":"برآمدی معیار کے اجزاء سے تیار کردہ توانائی سے بھرپور خوراک جو ڈیری جانوروں میں دودھ کی پیداوار بڑھانے میں مدد دیتی ہے۔",
+    "Fattening feed formulated to build weight and muscle in young stock.":"کم عمر مویشیوں کا وزن اور پٹھے بڑھانے کے لیے تیار کردہ فربہ کرنے والا ونڈہ۔",
+    "Formulated compound feed for milk and ghee-producing goats — a noticeable improvement in milk and health.":"دودھ اور گھی دینے والی بکریوں کے لیے تیار کردہ مرکب خوراک—دودھ اور صحت میں نمایاں بہتری کے لیے۔",
+    "Farm-tested wanda for preparing Qurbani goats, built for excellent meat production.":"قربانی کے بکرے تیار کرنے کے لیے فارم پر آزمودہ ونڈہ، بہترین گوشت کی پیداوار کے لیے۔",
+    "Premium starter wanda for growing kids — complete nutrition to support healthy early growth.":"بڑھتے ہوئے بکری کے بچوں کے لیے اعلیٰ معیار کا ابتدائی ونڈہ—صحت مند ابتدائی نشوونما کے لیے مکمل غذائیت۔",
+    "Total Mix Ration prepared from dry lucerne — a complete, balanced diet that supports milk and meat gain in goats.":"خشک لوسن سے تیار کردہ ٹوٹل مکس راشن—بکریوں میں دودھ اور گوشت بڑھانے کے لیے مکمل اور متوازن خوراک۔",
+    "A+ quality Rhode grass hay for reliable, everyday roughage.":"روزمرہ کی قابلِ اعتماد ریشہ دار خوراک کے لیے اعلیٰ معیار کا روڈ گراس خشک چارہ۔",
+    "Excellent quality wheat straw, completely free from soil and impurities.":"اعلیٰ معیار کا گندم کا بھوسہ، مٹی اور ملاوٹ سے مکمل پاک۔",
+    "Chelated mineral & vitamin premix for sheep and goats — supports growth, breeding and immunity. 25kg.":"بھیڑ اور بکریوں کے لیے چیلیٹڈ منرل اور وٹامن پری مکس—نشوونما، افزائشِ نسل اور قوتِ مدافعت میں معاون۔ 25 کلو۔",
+    "Chelated mineral & vitamin premix for cattle — supports growth, milk yield and disease resistance. 25kg.":"مویشیوں کے لیے چیلیٹڈ منرل اور وٹامن پری مکس—نشوونما، دودھ کی پیداوار اور بیماریوں کے خلاف مزاحمت میں معاون۔ 25 کلو۔",
+    "Corn silage":"مکئی کا سائیلیج",
+    "Dairy & goats":"ڈیری مویشی اور بکریاں",
+    "45kg bags / 80kg bales":"45 کلو بوریاں / 80 کلو گانٹھیں",
+    "Properly fermented + inoculant":"مکمل خمیر شدہ + انوکولنٹ",
+    "Alfalfa hay":"الفالفا خشک چارہ",
+    "Dairy cattle & goats":"ڈیری مویشی اور بکریاں",
+    "Protein-rich forage":"پروٹین سے بھرپور چارہ",
+    "Export quality":"برآمدی معیار",
+    "Wanda / compound feed":"ونڈہ / مرکب خوراک",
+    "Dairy animals":"ڈیری جانور",
+    "Energy-rich":"توانائی سے بھرپور",
+    "Milk-output focused":"دودھ کی پیداوار پر مرکوز",
+    "Wanda / fattening feed":"ونڈہ / فربہ کرنے والی خوراک",
+    "Young stock":"کم عمر مویشی",
+    "Weight gain":"وزن میں اضافہ",
+    "Muscle building":"پٹھوں کی افزائش",
+    "Compound feed":"مرکب خوراک",
+    "Goats":"بکریاں",
+    "Milk & ghee production":"دودھ اور گھی کی پیداوار",
+    "Health focused":"صحت پر مرکوز",
+    "Qurbani goats":"قربانی کے بکرے",
+    "Meat production":"گوشت کی پیداوار",
+    "Starter wanda":"ابتدائی ونڈہ",
+    "Goat kids":"بکری کے بچے",
+    "Early growth":"ابتدائی نشوونما",
+    "Complete nutrition":"مکمل غذائیت",
+    "Total Mix Ration":"ٹوٹل مکس راشن",
+    "Dry lucerne":"خشک لوسن",
+    "Milk & meat gain":"دودھ اور گوشت میں اضافہ",
+    "Rhode grass hay":"روڈ گراس خشک چارہ",
+    "Everyday roughage":"روزمرہ ریشہ دار خوراک",
+    "A+ quality":"اعلیٰ معیار",
+    "For herd feeding":"ریوڑ کی خوراک کے لیے",
+    "Wheat straw":"گندم کا بھوسہ",
+    "Roughage":"ریشہ دار خوراک",
+    "Soil-free":"مٹی سے پاک",
+    "Impurity-free":"ملاوٹ سے پاک",
+    "Chelated mineral + vitamin":"چیلیٹڈ منرل + وٹامن",
+    "Sheep & goats":"بھیڑ اور بکریاں",
+    "Growth & breeding":"نشوونما اور افزائشِ نسل",
+    "Cattle":"مویشی",
+    "Growth & milk yield":"نشوونما اور دودھ کی پیداوار",
+    "Packaging":"پیکنگ",
+    "Ask a product price":"مصنوعات کی قیمت پوچھیں",
+    "No products":"کوئی مصنوعات نہیں"
+  };
+  const originalText = new WeakMap();
+  const lastTranslatedText = new WeakMap();
+  const languageKey = 'js-site-language';
+  const selector = document.getElementById('languageSelector');
+  let language = 'ur';
+  try {
+    language = localStorage.getItem(languageKey) === 'en' ? 'en' : 'ur';
+  } catch(error) {
+    console.error('Unable to read the saved language preference.', error);
+  }
+
+  function translateTextNode(node) {
+    const current = node.nodeValue;
+    const source = lastTranslatedText.has(node) && current === lastTranslatedText.get(node)
+      ? originalText.get(node) : current;
+    if(!lastTranslatedText.has(node) || current !== lastTranslatedText.get(node)) {
+      originalText.set(node, source);
+    }
+    if(language === 'en') {
+      if(current !== source) node.nodeValue = source;
+      lastTranslatedText.set(node, source);
+      return;
+    }
+    const leading = source.match(/^\s*/)[0];
+    const trailing = source.match(/\s*$/)[0];
+    const text = source.trim();
+    const translated = translations[text];
+    if(!translated) {
+      lastTranslatedText.set(node, source);
+      return;
+    }
+    const result = leading + translated + trailing;
+    if(current !== result) node.nodeValue = result;
+    lastTranslatedText.set(node, result);
+  }
+
+  function translateAttributes(root) {
+    const elements = [root, ...root.querySelectorAll('*')].filter(element => element && element.attributes);
+    elements.forEach(element => {
+      ['aria-label', 'title', 'alt', 'placeholder'].forEach(attribute => {
+        const value = element.getAttribute(attribute);
+        if(!value) return;
+        if(!element.hasAttribute('data-original-' + attribute)) {
+          element.setAttribute('data-original-' + attribute, value);
+        }
+        const original = element.getAttribute('data-original-' + attribute);
+        element.setAttribute(attribute, language === 'ur' ? (translations[original] || original) : original);
+      });
+    });
+  }
+
+  function applyLanguage() {
+    document.documentElement.lang = language;
+    document.documentElement.dir = language === 'ur' ? 'rtl' : 'ltr';
+    document.title = language === 'ur'
+      ? 'جے ایس فیڈز اینڈ فوڈرز | ڈاکٹر عبدالباسط کے لائیوسٹاک ونڈے'
+      : 'JS Feeds & Fodders | Livestock Nutrition by Dr Abdul Basit';
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        return node.parentElement && !node.parentElement.closest('script,style,[aria-hidden="true"]')
+          ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+      }
+    });
+    let node;
+    while((node = walker.nextNode())) translateTextNode(node);
+    translateAttributes(document.body);
+    selector.value = language;
+  }
+
+  selector.addEventListener('change', () => {
+    language = selector.value === 'en' ? 'en' : 'ur';
+    try {
+      localStorage.setItem(languageKey, language);
+    } catch(error) {
+      console.error('Unable to save the language preference.', error);
+    }
+    applyLanguage();
+  });
+
+  applyLanguage();
+  const observer = new MutationObserver(records => {
+    records.forEach(record => {
+      if(record.type === 'characterData') {
+        translateTextNode(record.target);
+        return;
+      }
+      record.addedNodes.forEach(addedNode => {
+        if(addedNode.nodeType === Node.TEXT_NODE) translateTextNode(addedNode);
+        else if(addedNode.nodeType === Node.ELEMENT_NODE) {
+          const walker = document.createTreeWalker(addedNode, NodeFilter.SHOW_TEXT);
+          let textNode;
+          while((textNode = walker.nextNode())) translateTextNode(textNode);
+          translateAttributes(addedNode);
+        }
+      });
+    });
+  });
+  observer.observe(document.body, {subtree:true, childList:true, characterData:true});
+})();
+</script>
 </body>
 </html>
