@@ -1200,6 +1200,189 @@
   }
   .hero-stage::after{filter:none;}
   #why{background-attachment:scroll;}
+  :root{--sidebar-width:250px;}
+  .section-sidebar{left:0;right:auto;width:var(--sidebar-width);padding:24px 14px 18px;background:linear-gradient(180deg,#073b25 0%,#052d1c 58%,#031f15 100%);border-right:1px solid rgba(221,190,92,.24);border-left:0;box-shadow:10px 0 34px rgba(0,0,0,.24);}
+  .sidebar-brand{gap:10px;padding:4px 8px 18px;border-bottom:1px solid rgba(246,243,231,.16);}
+  .sidebar-brand .brand-mark{width:52px;height:52px;}
+  .sidebar-brand .t1{font-size:15px;}
+  .language-control{margin:15px 4px 12px;}
+  .sidebar-links{gap:4px;padding:10px 0 14px;}
+  .sidebar-links a{min-height:42px;padding:8px 12px;border-radius:12px;font-size:14px;}
+  .sidebar-links a:hover,.sidebar-links a.active{background:linear-gradient(100deg,rgba(218,184,76,.25),rgba(22,132,68,.22));color:#f1d36d;transform:translateX(2px);}
+  .sidebar-links .sidebar-products-link{min-height:42px;padding:8px 12px;border-radius:12px;font-size:14px;}
+  .sidebar-links .sidebar-products-link:hover{transform:translateX(2px);}
+  .sidebar-products-subnav{padding-left:12px;}
+  .sidebar-whatsapp{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:9px;min-height:44px;margin:2px 2px 12px;padding:9px 14px;border:1px solid rgba(116,237,135,.52);border-radius:999px;background:linear-gradient(120deg,#0d9c49,#15bd55);box-shadow:0 10px 24px rgba(0,0,0,.2);color:#fff;font-size:14px;font-weight:700;transition:transform .2s ease,filter .2s ease,box-shadow .2s ease;}
+  .sidebar-whatsapp:hover{transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 14px 28px rgba(0,0,0,.26);}
+  .sidebar-whatsapp svg{width:19px;height:19px;flex:none;}
+  .sidebar-footer{padding:14px 4px 0;font-size:11px;line-height:1.75;}
+  .page-content{margin-left:var(--sidebar-width);margin-right:0;}
+  html[lang="ur"] .section-sidebar{left:0;right:auto;border-right:1px solid rgba(221,190,92,.24);border-left:0;}
+  html[lang="ur"] .page-content{margin-left:var(--sidebar-width);margin-right:0;}
+  html[lang="ur"] .sidebar-toggle{left:14px;right:auto;}
+  html[lang="ur"] .sidebar-links a:hover,html[lang="ur"] .sidebar-links a.active,
+  html[lang="ur"] .sidebar-links .sidebar-products-link:hover{transform:translateX(2px);}
+  html[lang="ur"] .sidebar-products-subnav{padding:2px 12px 1px 0;}
+  html[lang="ur"] .sidebar-links .sidebar-products-link{text-align:right;}
+  body.page-home .topbar{display:none;}
+  body.page-home header{position:fixed;top:0;left:var(--sidebar-width);right:0;z-index:61;height:0;min-height:0;border:0;background:transparent;box-shadow:none;pointer-events:none;}
+  body.page-home header .nav{height:0;min-height:0;padding:0;pointer-events:none;}
+  body.page-home .nav-identity{display:none;}
+  body.page-home .nav-actions{position:fixed;top:18px;right:22px;gap:8px;pointer-events:auto;}
+  body.page-home header .icon-btn{width:40px;height:40px;border-color:rgba(255,255,255,.55);background:rgba(5,45,28,.76);backdrop-filter:blur(8px);}
+  body.page-home .page-content{display:flex;flex-direction:column;}
+  body.page-home #home{order:1;}
+  body.page-home .conveyor{order:2;}
+  body.page-home #homeProductOverview{order:3;}
+  body.page-home #about,body.page-home #why,body.page-home #gallery,body.page-home #faq{display:none;}
+  body.page-home:not(.page-why):not(.page-reviews) #reviews{display:none;}
+  body.page-home footer{order:9;}
+  body.page-home #locations,body.page-home #products,body.page-home #consultancy{display:none;}
+  body.page-home #reviews,body.page-home #faq{padding:54px 0;}
+  body.page-home #faq .faq-group:not(:first-child),
+  body.page-home #faq .faq-item:nth-child(n+3){display:none;}
+  body.page-home #faq .faq-groups{grid-template-columns:1fr;max-width:820px;}
+  body.page-home #faq .faq-cta{flex-wrap:wrap;}
+  body.page-home #faq .faq-cta::after{content:none;}
+  body.page-home #faq .faq-preview-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 18px;border:1px solid rgba(22,123,64,.28);border-radius:999px;color:#176b3a;font-weight:700;text-decoration:none;}
+  body.page-home #faq .faq-preview-link:hover{background:#e8f0e2;}
+  body.page-home #home{min-height:min(680px,calc(100svh - 22px));padding:84px 0 54px;background-color:#083d26;background-image:linear-gradient(90deg,rgba(4,38,23,.94) 0%,rgba(4,38,23,.84) 38%,rgba(4,38,23,.24) 100%),url('https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=2000&q=85');background-size:cover;background-position:center 55%;border-bottom:4px solid #d5b744;}
+  html[dir="rtl"] body.page-home #home{background-image:linear-gradient(270deg,rgba(4,38,23,.94) 0%,rgba(4,38,23,.84) 38%,rgba(4,38,23,.24) 100%),url('https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=2000&q=85');}
+  body.page-home #home::before{content:none;}
+  body.page-home #home::after{content:none;}
+  body.page-home #home .factory-bg,body.page-home #home .grain-particles{display:none;}
+  body.page-home #home .hero-grid{display:block;min-height:0;padding:24px clamp(22px,6vw,82px);max-width:900px;margin:0;}
+  body.page-home #home .hero-grid>div:first-child{max-width:700px;}
+  body.page-home #home .hero-brand-lockup,
+  body.page-home #home .hero-stage,body.page-home #home .hero-stats{display:none;}
+  body.page-home #home .doctor-intro{display:grid;grid-template-columns:230px minmax(0,1fr);align-items:center;gap:18px;width:min(660px,100%);margin:0 0 20px;padding:12px 16px;border:1px solid rgba(255,255,255,.2);border-left:3px solid #e5c34b;border-radius:16px;background:rgba(4,42,26,.76);color:#f3f5e9;box-shadow:0 12px 28px rgba(0,0,0,.2);backdrop-filter:blur(8px);}
+  body.page-home #home .doctor-intro-photo{width:230px;height:300px;max-width:none;margin:0;border:1px solid rgba(255,255,255,.2);border-radius:12px;object-fit:cover;object-position:center 18%;box-shadow:0 8px 18px rgba(0,0,0,.25);}
+  body.page-home #home .doctor-intro-copy{align-self:center;padding:0 2px;color:#eef1e6;font-size:12px;line-height:1.55;}
+  body.page-home #home .doctor-intro-copy::before{margin-bottom:5px;font-size:9px;}
+  body.page-home #home .doctor-intro-copy::after{margin-top:8px;padding-top:7px;font-size:9px;}
+  body.page-home #home .doctor-intro-copy strong{margin-bottom:5px;color:#fff;font-size:15px;}
+  html[lang="ur"] body.page-home #home .doctor-intro-copy::before{content:"ویٹرنری کی رہنمائی میں";font-family:'Jameel Noori Nastaleeq',serif;font-size:14px;letter-spacing:0;}
+  html[lang="ur"] body.page-home #home .doctor-intro-copy::after{content:"سائیلیج · ونڈہ · خشک چارہ · منرلز";font-family:'Jameel Noori Nastaleeq',serif;font-size:14px;letter-spacing:0;}
+  body.page-home #home .eyebrow{margin-bottom:16px;border-color:rgba(255,255,255,.36);background:rgba(3,43,26,.42);color:#f8edc1;}
+  body.page-home #home h1{max-width:720px;margin-bottom:16px;font-family:'Inter',sans-serif;font-size:clamp(38px,5.4vw,70px);font-weight:800;line-height:1.02;letter-spacing:-.045em;color:#fff;text-shadow:0 4px 22px rgba(0,0,0,.28);}
+  body.page-home #home h1 em{background:none;color:#f4d45c;-webkit-text-fill-color:#f4d45c;text-shadow:0 2px 20px rgba(0,0,0,.24);}
+  html[lang="ur"] body.page-home #home h1{font-family:'Jameel Noori Nastaleeq',serif;font-size:clamp(35px,4.7vw,58px);font-weight:400;line-height:1.55;letter-spacing:0;}
+  body.page-home #home .lede{max-width:540px;margin-bottom:20px;color:#fff;font-size:clamp(15px,1.45vw,18px);line-height:1.6;text-shadow:0 1px 10px rgba(0,0,0,.3);}
+  body.page-home #home .hero-reach{margin-bottom:22px;}
+  body.page-home #home .hero-reach span{border-color:rgba(255,255,255,.25);background:rgba(5,49,29,.58);color:#fff;}
+  body.page-home #home .hero-actions{gap:11px;margin:0;}
+  body.page-home #home .hero-actions .btn{min-height:46px;padding:12px 22px;font-size:14px;}
+  body.page-home #home .btn-primary{background:linear-gradient(135deg,#e5b92e,#f6d54d);color:#173b24;box-shadow:0 10px 24px rgba(212,171,34,.35);}
+  body.page-home #home .btn-whatsapp{background:linear-gradient(135deg,#0e9744,#20b85b);box-shadow:0 10px 22px rgba(5,67,31,.38);}
+  body.page-home #home .btn-ghost{border-color:rgba(255,255,255,.7);background:rgba(4,47,29,.4);color:#fff;}
+  body.page-home #home .quality-strip{grid-template-columns:repeat(4,minmax(0,1fr));max-width:720px;margin-top:30px;}
+  body.page-home #home .quality-item{border-color:rgba(255,255,255,.18);background:rgba(4,44,27,.56);color:#f1f3e7;backdrop-filter:blur(6px);}
+  body.page-home #home .quality-item strong{color:#f2d45d;}
+  body.page-home #homeProductOverview,
+  body.page-home #about,
+  body.page-home #faq{--charcoal:#f7f5eb;--charcoal-2:#fffdf6;--charcoal-3:#eaf0e4;--cream:#153b27;--wheat-light:#294331;--line:rgba(21,59,39,.15);--hay:#a58323;--hay-bright:#a9831f;--green:#167b40;--rust:#168447;--rust-bright:#25a553;--olive:#396d40;--olive-light:#609247;--shadow:0 14px 34px rgba(15,49,29,.1);--shadow-lg:0 22px 48px rgba(15,49,29,.16);color:#183d29;}
+  body.page-home #homeProductOverview{background:#f7f5eb;padding:38px 0 50px;}
+  body.page-home #homeProductOverview .section-head{max-width:none;margin:0 auto 24px;text-align:center;}
+  body.page-home #homeProductOverview .section-tag{justify-content:center;color:#8f711b;}
+  body.page-home #homeProductOverview .section-head h2{color:#123d27;font-size:clamp(26px,3vw,36px);}
+  body.page-home #homeProductOverview .section-head p{max-width:620px;margin:10px auto 0;color:#526652;font-size:14px;}
+  .home-product-showcase{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:30px;}
+  .showcase-product{position:relative;height:clamp(200px,22vw,285px);overflow:hidden;border:1px solid rgba(25,70,37,.16);border-radius:15px;background:#dce7d2;box-shadow:0 8px 18px rgba(16,54,30,.12);isolation:isolate;}
+  .showcase-product::after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(180deg,transparent 0%,rgba(4,40,22,.86) 100%);z-index:0;}
+  .showcase-product img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease,filter .5s ease;}
+  .showcase-product:hover img{transform:scale(1.06);filter:saturate(1.08);}
+  .showcase-product-label{position:absolute;inset:auto 0 0;z-index:1;display:grid;grid-template-columns:22px 1fr;align-items:center;column-gap:5px;padding:10px 13px;color:#fff;}
+  .showcase-product-label>span{grid-row:span 2;color:#f2d35d;}
+  .showcase-product-label strong{font-size:16px;line-height:1.2;}
+  .showcase-product-label small{margin-top:3px;color:rgba(255,255,255,.82);font-size:10px;line-height:1.3;}
+  body.page-home #homeProductOverview .solution-grid{display:none;}
+  body.page-home #homeProductOverview .solution-card{min-height:145px;border-color:rgba(24,73,39,.14);background:linear-gradient(145deg,#fffdf6,#eaf0e4);box-shadow:0 5px 16px rgba(20,54,33,.07);}
+  body.page-home #homeProductOverview .solution-card h3{color:#174a2d;}
+  body.page-home #homeProductOverview .solution-card p{color:#3f5944;}
+  .home-order-band{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:30px;padding:22px clamp(20px,4vw,44px);border:1px solid rgba(255,255,255,.12);border-radius:18px;background:linear-gradient(110deg,#064026,#0b5b32 62%,#21773b);box-shadow:0 14px 30px rgba(13,62,32,.16);color:#fff;}
+  .home-order-band h2{margin:2px 0 5px;color:#fff;font-size:clamp(20px,2.4vw,28px);line-height:1.2;}
+  .home-order-band p{margin:0;color:rgba(255,255,255,.82);font-size:13px;}
+  .home-order-kicker{color:#f2d35d;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;}
+  .home-order-band .btn{flex:none;background:linear-gradient(135deg,#e5b92e,#f5d652);color:#173b24;box-shadow:0 8px 20px rgba(0,0,0,.2);}
+  body.page-home #about{padding:54px 0;background:#f7f5eb;border-top:1px solid rgba(20,63,38,.1);border-bottom:1px solid rgba(20,63,38,.1);}
+  body.page-home #about .about-intro{max-width:none;grid-template-columns:minmax(0,1.2fr) minmax(240px,.8fr);gap:30px;margin-bottom:28px;}
+  body.page-home #about .about-intro h2{color:#12452b;font-size:clamp(28px,3.2vw,40px);line-height:1.2;}
+  body.page-home #about .about-intro-copy>p{color:#405a45;}
+  body.page-home #about .about-intro-visual{height:240px;border-radius:18px;}
+  body.page-home #about .about-snapshot{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:30px;}
+  body.page-home #about .about-snapshot-card{background:#fffdf6;border-color:rgba(23,65,37,.12);box-shadow:0 6px 18px rgba(15,49,29,.07);}
+  body.page-home #about .about-panel{background:linear-gradient(145deg,#eaf0e4,#fffdf6);box-shadow:0 12px 28px rgba(15,49,29,.1);}
+  body.page-home #about .about-panel h3,body.page-home #about .about-body h2{color:#153b27;}
+  body.page-home #about .about-body p{color:#405a45;}
+  body.page-home #why{padding:66px 0;background-image:linear-gradient(90deg,rgba(4,39,23,.86),rgba(7,50,29,.72)),url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=82');background-position:center;background-size:cover;background-attachment:scroll;}
+  body.page-home #why .section-head h2,body.page-home #why .section-head p{color:#fff;}
+  body.page-home #why .section-tag{color:#f2d35d;}
+  body.page-home #why .why-card{min-height:175px;border-color:rgba(255,255,255,.16);background:linear-gradient(145deg,rgba(7,50,30,.9),rgba(4,34,22,.88));backdrop-filter:blur(4px);}
+  body.page-home #why .why-card h4{color:#f2d35d;}
+  body.page-home #why .why-card p{color:#f2f4e9;}
+  body.page-home #gallery{padding:60px 0;background:#edf2e8;}
+  body.page-home #gallery .section-head h2{color:#153b27;}
+  body.page-home #gallery .section-head p{color:#405a45;}
+  body.page-home #reviews{background:linear-gradient(115deg,#04351f,#07502d 62%,#0a3b24);border:0;}
+  body.page-home #reviews .section-head h2,body.page-home #reviews .section-head p{color:#fff;}
+  body.page-home #reviews .section-tag{color:#f2d35d;}
+  body.page-home #reviews .review-card{border-color:rgba(255,255,255,.15);background:linear-gradient(145deg,rgba(255,255,255,.1),rgba(255,255,255,.045));}
+  body.page-home #reviews .review-card blockquote,body.page-home #reviews .review-author strong{color:#fff;}
+  body.page-home #reviews .review-card .review-no-comment,body.page-home #reviews .review-author span{color:#e2eadc;}
+  body.page-home #reviews .reviews-summary{border-color:rgba(255,255,255,.18);background:rgba(255,255,255,.09);}
+  body.page-home #reviews .reviews-summary strong{color:#fff;}
+  body.page-home #reviews .reviews-summary span{color:#e2eadc;}
+  body.page-home #faq{padding:56px 0;background:#f7f5eb;}
+  body.page-home #faq .section-head h2{color:#153b27;}
+  body.page-home #faq .section-head p{color:#405a45;}
+  @media(max-width:920px){
+    :root{--sidebar-width:250px;}
+    .section-sidebar{width:min(300px,86vw);transform:translateX(-105%);}
+    .section-sidebar.open{transform:translateX(0);}
+    .section-sidebar.open~.sidebar-scrim{display:block;opacity:1;}
+    .sidebar-toggle{left:14px;right:auto;}
+    html[lang="ur"] .section-sidebar{transform:translateX(-105%);}
+    html[lang="ur"] .section-sidebar.open{transform:translateX(0);}
+    html[lang="ur"] .sidebar-toggle{left:14px;right:auto;}
+    .page-content,html[lang="ur"] .page-content{margin-left:0;margin-right:0;}
+    body.page-home header{left:0;}
+    body.page-home #home{min-height:min(650px,calc(100svh - 10px));}
+    body.page-home #home .hero-grid{padding-inline:clamp(22px,5vw,56px);}
+  }
+  @media(max-width:640px){
+    body.page-home .nav-actions{top:12px;right:12px;}
+    body.page-home .nav-actions .theme-toggle{display:none;}
+    body.page-home #home{min-height:620px;padding:76px 0 34px;background-position:58% center;}
+    html[dir="rtl"] body.page-home #home{background-image:linear-gradient(270deg,rgba(4,38,23,.93) 0%,rgba(4,38,23,.78) 58%,rgba(4,38,23,.35) 100%),url('https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=1400&q=80');}
+    body.page-home #home .hero-grid{padding:24px 20px;}
+    body.page-home #home h1{font-size:clamp(35px,10vw,50px);}
+    html[lang="ur"] body.page-home #home h1{font-size:clamp(34px,9vw,46px);line-height:1.6;}
+    body.page-home #home .hero-reach{gap:6px;}
+    body.page-home #home .hero-reach span{font-size:9px;padding:7px 9px;}
+    body.page-home #home .hero-actions{align-items:stretch;flex-direction:column;max-width:340px;}
+    body.page-home #home .hero-actions .btn{justify-content:center;width:100%;}
+    body.page-home #home .doctor-intro{grid-template-columns:140px minmax(0,1fr);gap:12px;margin-bottom:16px;padding:10px;}
+    body.page-home #home .doctor-intro-photo{width:140px;height:180px;}
+    body.page-home #home .doctor-intro-copy{font-size:11px;line-height:1.5;}
+    body.page-home #home .doctor-intro-copy strong{font-size:14px;}
+    body.page-home #home .quality-strip{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:20px;}
+    .home-product-showcase{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;}
+    .showcase-product{height:175px;}
+    .showcase-product-label{padding:8px;}
+    .showcase-product-label strong{font-size:14px;}
+    .showcase-product-label small{font-size:9px;}
+    body.page-home #homeProductOverview .solution-grid{grid-template-columns:1fr 1fr;}
+    .home-order-band{align-items:stretch;flex-direction:column;padding:20px;}
+    .home-order-band .btn{width:100%;justify-content:center;}
+    body.page-home #faq .faq-cta{align-items:stretch;flex-direction:column;}
+    body.page-home #faq .faq-cta .btn,body.page-home #faq .faq-preview-link{width:100%;justify-content:center;}
+  }
+  @media(max-width:390px){
+    .section-sidebar{width:86vw;}
+    body.page-home #home .hero-actions{max-width:none;}
+    body.page-home #home .quality-item{font-size:9px;}
+    body.page-home #about .about-snapshot{grid-template-columns:1fr;}
+  }
 </style>
 </head>
 <body>
@@ -1207,6 +1390,10 @@
 
 <aside class="section-sidebar" id="sectionSidebar" aria-label="Website sections">
   <button class="sidebar-close" onclick="toggleSidebar()" aria-label="Close sections">×</button>
+  <a class="sidebar-brand" href="?page=home" aria-label="JS Feeds and Fodders home">
+    <div class="brand-mark"><img id="sidebarLogoImg" alt="JS Feeds & Fodders logo"></div>
+    <div><div class="t1">JS Feeds &amp; Fodders</div><div class="t2">Hasilpur</div></div>
+  </a>
   <div class="language-control">
     <label for="languageSelector">Language</label>
     <select id="languageSelector" aria-label="Choose language">
@@ -1214,14 +1401,10 @@
       <option value="en">English</option>
     </select>
   </div>
-  <a class="sidebar-brand" href="index.html?page=home" aria-label="JS Feeds and Fodders home">
-    <div class="brand-mark"><img id="sidebarLogoImg" alt="JS Feeds & Fodders logo"></div>
-    <div><div class="t1">JS Feeds &amp; Fodders</div><div class="t2">Hasilpur</div></div>
-  </a>
   <nav class="sidebar-links">
-    <a href="index.html?page=home" data-section="home">Home</a>
-    <a href="index.html?page=about" data-section="about">About Us</a>
-    <a href="index.html?page=consultancy" data-section="consultancy">Farm Consultancy</a>
+    <a href="?page=home" data-section="home">Home</a>
+    <a href="?page=about" data-section="about">About Us</a>
+    <a href="?page=consultancy" data-section="consultancy">Farm Consultancy</a>
     <div class="sidebar-product-group">
       <div class="sidebar-products-head">
         <button class="sidebar-products-link" type="button" aria-expanded="false" aria-controls="sidebarProductSubnav">Products</button>
@@ -1230,18 +1413,22 @@
         </button>
       </div>
       <div class="sidebar-products-subnav" id="sidebarProductSubnav">
-        <a href="index.html?page=feeds" data-section="feeds">Feeds</a>
-        <a href="index.html?page=fodders" data-section="fodders">Fodders</a>
-        <a href="index.html?page=minerals" data-section="minerals">Minerals</a>
+        <a href="?page=feeds" data-section="feeds">Feeds</a>
+        <a href="?page=fodders" data-section="fodders">Fodders</a>
+        <a href="?page=minerals" data-section="minerals">Minerals</a>
       </div>
     </div>
-    <a href="index.html?page=gallery" data-section="gallery">Factory Visit</a>
-    <a href="index.html?page=locations" data-section="locations">Location</a>
-    <a href="index.html?page=contact" data-section="contact">Contact</a>
-    <a href="index.html?page=why" data-section="why">Why Choose Us</a>
-    <a href="index.html?page=reviews" data-section="reviews">Customer Reviews</a>
-    <a href="index.html?page=faq" data-section="faq">Frequently Asked Questions</a>
+    <a href="?page=gallery" data-section="gallery">Factory Visit</a>
+    <a href="?page=locations" data-section="locations">Location</a>
+    <a href="?page=contact" data-section="contact">Contact</a>
+    <a href="?page=why" data-section="why">Why Choose Us</a>
+    <a href="?page=reviews" data-section="reviews">Customer Reviews</a>
+    <a href="?page=faq" data-section="faq">Frequently Asked Questions</a>
   </nav>
+  <a class="sidebar-whatsapp" id="sidebarWhatsapp" href="#" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1s-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5s-.7-1.6-.9-2.2-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4A2.6 2.6 0 0 0 6.4 9c0 1.5 1.1 3 1.3 3.2s2.2 3.4 5.4 4.7c2.7 1.1 2.7.7 3.2.7s1.6-.7 1.9-1.3.3-1.2.2-1.3-.2-.2-.5-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>
+    <span>Order on WhatsApp</span>
+  </a>
   <div class="sidebar-footer"><strong>Dr Abdul Basit · Veterinary Doctor</strong><br>Open daily 09:00 – 18:00</div>
 </aside>
 <button class="sidebar-toggle" onclick="toggleSidebar()" aria-label="Open website sections">
@@ -1274,10 +1461,10 @@
       </div>
     </div>
     <nav class="links">
-      <a href="index.html?page=about">About</a>
-      <a href="index.html?page=products">Products</a>
-      <a href="index.html?page=gallery">Factory</a>
-      <a href="index.html?page=contact">Contact</a>
+      <a href="?page=about">About</a>
+      <a href="?page=products">Products</a>
+      <a href="?page=gallery">Factory</a>
+      <a href="?page=contact">Contact</a>
     </nav>
     <div class="nav-identity" aria-label="Website identity">
       <div><strong>JS Feeds &amp; Fodders</strong><span>Managing Director · Dr Abdul Basit</span></div>
@@ -1291,7 +1478,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="21" r="1.4"/><circle cx="18" cy="21" r="1.4"/><path d="M2.5 3h2l2.4 12.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 7H6"/></svg>
         <span class="cart-badge" id="cartBadge" style="display:none;">0</span>
       </button>
-      <a class="nav-cta" href="index.html?page=products">Shop Products</a>
+      <a class="nav-cta" href="?page=products">Shop Products</a>
     </div>
   </div>
 </header>
@@ -1365,10 +1552,14 @@
         <span>UAE export ready</span>
       </div>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="index.html?page=products">View Products</a>
+        <a class="btn btn-primary" href="?page=products">Explore Products</a>
         <a class="btn btn-whatsapp" id="heroWhatsapp" href="#" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" width="17" height="17"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1s-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5s-.7-1.6-.9-2.2-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4A2.6 2.6 0 0 0 6.4 9c0 1.5 1.1 3 1.3 3.2s2.2 3.4 5.4 4.7c2.7 1.1 2.7.7 3.2.7s1.6-.7 1.9-1.3.3-1.2.2-1.3-.2-.2-.5-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>
           Order on WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="?page=gallery">
+          <span aria-hidden="true">▶</span>
+          Watch Our Factory
         </a>
       </div>
       <div class="hero-stats">
@@ -1427,7 +1618,7 @@
         <h2>Farm-ready nutrition, guided by veterinary expertise.</h2>
         <p>JS Feeds &amp; Fodders is a Hasilpur-based supplier serving cattle and goat farmers across Punjab. It grew from farm-level consultancy into a dedicated silage, hay, wanda and mineral-mixture business. Veterinary and livestock-management experience informs the range, with a focus on everyday herd health, milk yield, weight gain and breeding — at fair, consistent rates.</p>
       </div>
-      <figure class="about-intro-visual"><img id="aboutGrainsImage" src="feed-grains-assorted.jpg" alt="A colorful assortment of grains used in livestock feed" loading="eager" decoding="async"></figure>
+      <figure class="about-intro-visual"><img id="aboutGrainsImage" src="factory.jpg" alt="Wrapped silage bales ready for livestock feed" loading="eager" decoding="async"></figure>
     </div>
 
     <div class="about-snapshot" aria-label="JS Feeds and Fodders at a glance">
@@ -1517,8 +1708,8 @@
     </div>
 
     <div class="section-cta about-cta">
-      <a class="btn btn-primary" href="index.html?page=products">View Products</a>
-      <a class="btn btn-whatsapp" href="index.html?page=consultancy">Book a Farm Consultation</a>
+      <a class="btn btn-primary" href="?page=products">View Products</a>
+      <a class="btn btn-whatsapp" href="?page=consultancy">Book a Farm Consultation</a>
     </div>
   </div>
 </section>
@@ -1574,7 +1765,7 @@
     </div>
     <div class="consultancy-cta">
     <a class="btn btn-whatsapp" id="consultancyWhatsapp" href="#" target="_blank" rel="noopener">Book a Farm Consultation</a>
-    <a class="btn btn-primary" href="index.html?page=contact">Contact Us</a>
+    <a class="btn btn-primary" href="?page=contact">Contact Us</a>
     </div>
   </div>
 </section>
@@ -1642,7 +1833,7 @@
       <div class="nutrition-visual"><img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ff?auto=format&amp;fit=crop&amp;w=900&amp;q=82" alt="Farmer working with a livestock feed crop"><span>Farm-to-feed care</span></div>
     </div>
     <div class="section-cta">
-      <a class="btn btn-primary" href="index.html?page=locations">Visit Our Factory</a>
+      <a class="btn btn-primary" href="?page=locations">Visit Our Factory</a>
     </div>
   </div>
 </section>
@@ -1652,7 +1843,7 @@
     <div class="product-sections" id="productGrid"></div>
     <div class="section-cta">
       <a class="btn btn-whatsapp" id="productOrderWhatsapp" href="#" target="_blank" rel="noopener">Order on WhatsApp</a>
-      <a class="btn btn-primary" href="index.html?page=contact">Contact Us</a>
+      <a class="btn btn-primary" href="?page=contact">Contact Us</a>
     </div>
   </div>
 </section>
@@ -1701,8 +1892,8 @@
       </div>
     </div>
     <div class="section-cta">
-      <a class="btn btn-primary" href="index.html?page=products">View Products</a>
-      <a class="btn btn-whatsapp" href="index.html?page=consultancy">Book a Farm Consultation</a>
+      <a class="btn btn-primary" href="?page=products">View Products</a>
+      <a class="btn btn-whatsapp" href="?page=consultancy">Book a Farm Consultation</a>
     </div>
   </div>
 </section>
@@ -1751,7 +1942,7 @@
       </article>
     </div>
     <div class="section-cta">
-      <a class="btn btn-primary" href="index.html?page=contact">Contact Us</a>
+      <a class="btn btn-primary" href="?page=contact">Contact Us</a>
     </div>
   </div>
 </section>
@@ -1819,7 +2010,7 @@
           </details>
           <details class="faq-item">
             <summary>Can I visit a factory?</summary>
-            <div class="faq-answer">The website includes a Factory Visit gallery, but does not publish walk-in hours or visitor arrangements. Please <a href="index.html?page=contact">contact the team</a> to ask before planning a visit.</div>
+            <div class="faq-answer">The website includes a Factory Visit gallery, but does not publish walk-in hours or visitor arrangements. Please <a href="?page=contact">contact the team</a> to ask before planning a visit.</div>
           </details>
           <details class="faq-item">
             <summary>Does the website mention export availability?</summary>
@@ -1835,6 +2026,7 @@
     <div class="faq-cta">
       <p>Need help with a product, order or farm consultancy enquiry?</p>
       <a class="btn btn-whatsapp" href="https://wa.me/923332827158?text=Assalam%20o%20Alaikum%2C%20I%20have%20a%20question%20about%20JS%20Feeds%20%26%20Fodders." target="_blank" rel="noopener">Contact Us</a>
+      <a class="faq-preview-link" href="?page=faq">View all FAQs →</a>
     </div>
   </div>
 </section>
@@ -1967,13 +2159,42 @@
       <h2>Explore our feed, fodder and mineral range.</h2>
       <p>Browse products by category, add items to your cart and check out on WhatsApp, or ask us for a current price.</p>
     </div>
+    <div class="home-product-showcase" aria-label="Featured livestock nutrition categories">
+      <a class="showcase-product" href="?page=fodders">
+        <img data-home-product="silageBagClean" alt="Loose chopped silage">
+        <span class="showcase-product-label"><span>🌿</span><strong>Silage</strong><small>Nutritious fermented fodder</small></span>
+      </a>
+      <a class="showcase-product" href="?page=feeds">
+        <img data-home-product="bagDiamond" alt="Loose mixed wanda feed">
+        <span class="showcase-product-label"><span>🌾</span><strong>Wanda</strong><small>Balanced daily nutrition</small></span>
+      </a>
+      <a class="showcase-product" href="?page=fodders">
+        <img data-home-product="alfalfaBale" alt="Loose hay">
+        <span class="showcase-product-label"><span>🍃</span><strong>Hay</strong><small>Quality forage for your herd</small></span>
+      </a>
+      <a class="showcase-product" href="?page=minerals">
+        <img data-home-product="cattleMineral" alt="Loose mineral mixture pellets">
+        <span class="showcase-product-label"><span>✦</span><strong>Mineral Mixtures</strong><small>Veterinary-guided support</small></span>
+      </a>
+    </div>
     <div class="solution-grid" aria-label="Products and services">
-      <a class="solution-card" href="index.html?page=fodders"><span class="solution-icon" aria-hidden="true">🌾</span><h3>Feed &amp; Fodder</h3><p>Silage, alfalfa hay, Rhode grass, wheat straw and wanda for herd nutrition.</p><span class="solution-link">Explore fodders →</span></a>
-      <a class="solution-card" href="index.html?page=minerals"><span class="solution-icon" aria-hidden="true">⚗️</span><h3>Minerals</h3><p>Mineral and vitamin premixes for cattle, sheep and goats.</p><span class="solution-link">View minerals →</span></a>
-      <a class="solution-card" href="index.html?page=feeds"><span class="solution-icon" aria-hidden="true">🐄</span><h3>Dairy Cattle</h3><p>Wanda and mineral products formulated around dairy herd needs.</p><span class="solution-link">View cattle feed →</span></a>
-      <a class="solution-card" href="index.html?page=feeds"><span class="solution-icon" aria-hidden="true">🐐</span><h3>Goats</h3><p>Goat-specific wanda, TMR and mineral products for different growth stages.</p><span class="solution-link">View goat products →</span></a>
-      <a class="solution-card" href="index.html?page=about"><span class="solution-icon" aria-hidden="true">🩺</span><h3>Farm Services</h3><p>Veterinary-led farm consultancy from Dr Abdul Basit.</p><span class="solution-link">About our expertise →</span></a>
-      <a class="solution-card" href="index.html?page=locations"><span class="solution-icon" aria-hidden="true">🌍</span><h3>UAE Export</h3><p>A+ export-quality products with UAE export availability. Contact the team about supply.</p><span class="solution-link">Export enquiry →</span></a>
+      <a class="solution-card" href="?page=fodders"><span class="solution-icon" aria-hidden="true">🌾</span><h3>Feed &amp; Fodder</h3><p>Silage, alfalfa hay, Rhode grass, wheat straw and wanda for herd nutrition.</p><span class="solution-link">Explore fodders →</span></a>
+      <a class="solution-card" href="?page=minerals"><span class="solution-icon" aria-hidden="true">⚗️</span><h3>Minerals</h3><p>Mineral and vitamin premixes for cattle, sheep and goats.</p><span class="solution-link">View minerals →</span></a>
+      <a class="solution-card" href="?page=feeds"><span class="solution-icon" aria-hidden="true">🐄</span><h3>Dairy Cattle</h3><p>Wanda and mineral products formulated around dairy herd needs.</p><span class="solution-link">View cattle feed →</span></a>
+      <a class="solution-card" href="?page=feeds"><span class="solution-icon" aria-hidden="true">🐐</span><h3>Goats</h3><p>Goat-specific wanda, TMR and mineral products for different growth stages.</p><span class="solution-link">View goat products →</span></a>
+      <a class="solution-card" href="?page=about"><span class="solution-icon" aria-hidden="true">🩺</span><h3>Farm Services</h3><p>Veterinary-led farm consultancy from Dr Abdul Basit.</p><span class="solution-link">About our expertise →</span></a>
+      <a class="solution-card" href="?page=locations"><span class="solution-icon" aria-hidden="true">🌍</span><h3>UAE Export</h3><p>A+ export-quality products with UAE export availability. Contact the team about supply.</p><span class="solution-link">Export enquiry →</span></a>
+    </div>
+    <div class="home-order-band">
+      <div>
+        <span class="home-order-kicker">JS Feeds &amp; Fodders</span>
+        <h2>Ready to boost your farm's productivity?</h2>
+        <p>Talk to our team for premium feed solutions and friendly, veterinary-led guidance.</p>
+      </div>
+      <a class="btn btn-primary" id="homeOrderWhatsapp" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1s-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5s-.7-1.6-.9-2.2-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4A2.6 2.6 0 0 0 6.4 9c0 1.5 1.1 3 1.3 3.2s2.2 3.4 5.4 4.7c2.7 1.1 2.7.7 3.2.7s1.6-.7 1.9-1.3.3-1.2.2-1.3-.2-.2-.5-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>
+        Order on WhatsApp
+      </a>
     </div>
   </div>
 </section>
@@ -1988,16 +2209,16 @@
       <div>
         <h3>Quick Links</h3>
         <nav class="foot-quicklinks" aria-label="Footer quick links">
-          <a href="index.html?page=home">Home</a>
-          <a href="index.html?page=about">About Us</a>
-          <a href="index.html?page=feeds">Feeds</a>
-          <a href="index.html?page=fodders">Fodders</a>
-          <a href="index.html?page=minerals">Minerals</a>
-          <a href="index.html?page=gallery">Factory Visit</a>
-          <a href="index.html?page=locations">Location</a>
-          <a href="index.html?page=contact">Contact</a>
-          <a href="index.html?page=why">Why Choose Us</a>
-          <a href="index.html?page=faq">Frequently Asked Questions</a>
+          <a href="?page=home">Home</a>
+          <a href="?page=about">About Us</a>
+          <a href="?page=feeds">Feeds</a>
+          <a href="?page=fodders">Fodders</a>
+          <a href="?page=minerals">Minerals</a>
+          <a href="?page=gallery">Factory Visit</a>
+          <a href="?page=locations">Location</a>
+          <a href="?page=contact">Contact</a>
+          <a href="?page=why">Why Choose Us</a>
+          <a href="?page=faq">Frequently Asked Questions</a>
         </nav>
       </div>
       <div class="foot-contact">
@@ -2253,21 +2474,31 @@ function saveCart(){
   localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(cart));
 }
 
+const HOME_PRODUCT_IMAGES = {
+  silageBagClean: 'product-images/home-silage.jpg',
+  bagDiamond: 'product-images/home-wanda.jpg',
+  alfalfaBale: 'product-images/home-hay.jpg',
+  cattleMineral: 'product-images/home-minerals.jpg'
+};
+
 /* ====== INIT IMAGES ====== */
 document.getElementById('logoImg').src = IMG.logo;
 document.getElementById('sidebarLogoImg').src = IMG.logo;
 document.getElementById('heroLogo').src = IMG.logo;
 document.getElementById('doctorIntroPhoto').src = IMG.portrait;
-document.getElementById('heroFactoryLandscape').src = 'homepage-farm-harvest.jpg';
-document.getElementById('heroFactoryPhoto').src = 'js-feeds-cattle-feed.jpg';
-document.getElementById('heroFarmScene').src = 'homepage-farm-harvest.jpg';
-document.getElementById('heroFactoryLandscape').fetchPriority = 'high';
-document.getElementById('heroFarmScene').fetchPriority = 'high';
 document.getElementById('heroCattle').src = 'https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=82';
 document.getElementById('heroGoat').src = 'https://images.unsplash.com/photo-1533318087102-b3ad366ed041?auto=format&fit=crop&w=900&q=82';
 document.getElementById('gallerySilageBales').src = IMG.silageBales3;
 document.getElementById('galleryDay').src = IMG.factoryDay;
 document.getElementById('galleryNight').src = IMG.factoryNight;
+document.querySelectorAll('[data-home-product]').forEach(image => {
+  const imageKey = image.dataset.homeProduct;
+  const imageSource = HOME_PRODUCT_IMAGES[imageKey];
+  if(!imageSource) throw new Error(`Missing image asset for homepage product: ${imageKey}`);
+  image.src = imageSource;
+  image.loading = 'lazy';
+  image.decoding = 'async';
+});
 document.getElementById('aboutDoctorPhoto').src = IMG.portrait2;
 document.getElementById('mdMessagePhoto').src = IMG.portrait;
 document.getElementById('bsTruckNight').src = IMG.aboutTruckNight;
@@ -2300,6 +2531,8 @@ document.getElementById('heroWhatsapp').href = waLink("Assalam o Alaikum, I'd li
 document.getElementById('contactWhatsapp').href = waLink("Assalam o Alaikum, I have a question about JS Feeds & Fodders products.");
 document.getElementById('productOrderWhatsapp').href = waLink("Assalam o Alaikum, I'd like to place an order for JS Feeds & Fodders products.");
 document.getElementById('consultancyWhatsapp').href = waLink("Assalam o Alaikum, I'd like to book a farm consultation with Dr Abdul Basit.");
+document.getElementById('sidebarWhatsapp').href = waLink("Assalam o Alaikum, I'd like to ask about JS Feeds & Fodders products.");
+document.getElementById('homeOrderWhatsapp').href = waLink("Assalam o Alaikum, I'd like to place an order for JS Feeds & Fodders products.");
 
 /* ====== RENDER PRODUCTS ====== */
 function productMedia(p){
@@ -2786,6 +3019,7 @@ observeReveals();
     "Pakistan-wide supply":"پورے پاکستان میں فراہمی",
     "UAE export ready":"متحدہ عرب امارات برآمد کے لیے دستیاب",
     "View Products":"مصنوعات دیکھیں",
+    "Explore Products":"مصنوعات دریافت کریں",
     "Order on WhatsApp":"واٹس ایپ پر آرڈر کریں",
     "Feed & Fodder Products":"ونڈہ اور چارے کی مصنوعات",
     "Days Open Weekly":"ہفتے کے ساتوں دن کھلا",
@@ -2934,6 +3168,21 @@ observeReveals();
     "What We Supply":"ہم کیا فراہم کرتے ہیں",
     "Explore our feed, fodder and mineral range.":"ہمارے ونڈے، چارے اور منرل مصنوعات دیکھیں۔",
     "Browse products by category, add items to your cart and check out on WhatsApp, or ask us for a current price.":"مصنوعات کو قسم کے مطابق دیکھیں، کارٹ میں شامل کرکے واٹس ایپ پر آرڈر کریں یا موجودہ قیمت معلوم کریں۔",
+    "Featured livestock nutrition categories":"مویشیوں کی غذائیت کے نمایاں زمرے",
+    "JS silage product":"جے ایس سائیلیج کی مصنوعات",
+    "JS wanda animal feed":"جے ایس ونڈہ جانوروں کی خوراک",
+    "JS alfalfa hay":"جے ایس الفالفا خشک چارہ",
+    "JS cattle mineral mixture":"جے ایس مویشی منرل مکسچر",
+    "Wrapped silage bales ready for livestock feed":"مویشیوں کی خوراک کے لیے لپٹی ہوئی سائیلیج کی گانٹھیں",
+    "Nutritious fermented fodder":"غذائیت سے بھرپور خمیر شدہ چارہ",
+    "Balanced daily nutrition":"روزانہ کی متوازن غذائیت",
+    "Quality forage for your herd":"آپ کے ریوڑ کے لیے اعلیٰ معیار کا چارہ",
+    "Veterinary-guided support":"ویٹرنری رہنمائی میں معاونت",
+    "Mineral Mixtures":"منرل مکسچر",
+    "Ready to boost your farm's productivity?":"کیا آپ اپنے فارم کی پیداوار بڑھانے کے لیے تیار ہیں؟",
+    "Talk to our team for premium feed solutions and friendly, veterinary-led guidance.":"اعلیٰ معیار کی خوراک اور ویٹرنری رہنمائی کے لیے ہماری ٹیم سے بات کریں۔",
+    "Watch Our Factory":"ہماری فیکٹری دیکھیں",
+    "View all FAQs →":"تمام سوالات دیکھیں ←",
     "Products and services":"مصنوعات اور خدمات",
     "Feed & Fodder":"ونڈہ اور چارہ",
     "Silage, alfalfa hay, Rhode grass, wheat straw and wanda for herd nutrition.":"ریوڑ کی غذائیت کے لیے سائیلیج، لوسن، روڈ گراس، گندم کا بھوسہ اور ونڈہ۔",
